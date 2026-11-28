@@ -2815,3 +2815,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-28T20:15:45Z,2026-11-28,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
 2026-11-28T21:15:43Z,2026-11-28,7e60cc379ba32b1a,2147516,Nick Schmaltz,UTA,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 5
 2026-11-28T21:15:43Z,2026-11-28,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 1
+2026-11-28T22:15:51Z,2026-11-28,5ada5afa044247d5,2845126,Martin Necas,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 1
+2026-11-28T22:15:51Z,2026-11-28,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 1 -> Expected to be out until at least Dec 5
+2026-11-28T22:15:51Z,2026-11-28,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,IR. Expected to be out until at least Nov 28 -> IR. Expected to be out until at least Nov 30
+2026-11-28T22:15:51Z,2026-11-28,e734462e7ba5a5d8,1899132,Rickard Rakell,PIT,opened,Lower Body - Expected to be out until at least Nov 30
+2026-11-28T22:15:51Z,2026-11-28,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,reopened,was marked returned 2026-11-25
+2026-11-28T22:15:51Z,2026-11-28,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Nov 25 -> Expected to be out until at least Dec 2
+2026-11-28T22:15:51Z,2026-11-28,e4ae369ebb00e48e,2178853,Erik Cernak,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 2
+2026-11-28T22:15:51Z,2026-11-28,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 2
