@@ -2828,3 +2828,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-29T00:15:43Z,2026-11-28,7f84a4c735fe1a30,29167273,Matvei Michkov,PHI,opened,Illness - Expected to be out until at least Nov 30
 2026-11-29T01:23:29Z,2026-11-28,0e6aa22cb2bcf3ac,2845125,Owen Tippett,PHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
 2026-11-29T01:23:29Z,2026-11-28,dbddea6892e26216,2076032,Josh Morrissey,WPG,opened,Undisclosed - Expected to be out until at least Nov 30
+2026-11-29T02:15:50Z,2026-11-28,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 5 -> Expected to be out until at least Dec 19
+2026-11-29T02:15:50Z,2026-11-28,1dc0e8af759f3230,1897644,Brenden Dillon,NJD,reopened,was marked returned 2026-11-26
+2026-11-29T02:15:50Z,2026-11-28,a8c20a1740124445,2094560,Anthony Duclair,NYI,opened,Lower Body - Day-to-Day
+2026-11-29T02:15:50Z,2026-11-28,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,opened,Upper Body - Day-to-Day

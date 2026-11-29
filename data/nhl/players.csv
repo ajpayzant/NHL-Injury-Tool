@@ -81,6 +81,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2094538,Tyler Bertuzzi,CHI,8477479,1995-02-24,L,roster,2026-11-14
 2094544,Connor Brown,NJD,8477015,1994-01-14,R,roster,2026-09-30
 2094547,William Carrier,CAR,8477478,1994-12-20,L,roster,2026-11-08
+2094560,Anthony Duclair,NYI,8477407,1995-08-26,L,roster,2026-11-28
 2094574,Ryan Graves,PIT,8477435,1995-05-21,D,roster,2026-09-26
 2094585,Tristan Jarry,EDM,8477465,1995-04-29,G,roster,2026-11-05
 2094777,Dylan DeMelo,WPG,8476331,1993-05-01,D,roster,2026-11-13
@@ -138,6 +139,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2198485,Jonas Siegenthaler,NJD,8478399,1997-05-06,D,roster,2026-10-07
 2233024,Miles Wood,TOR,8477425,1995-09-13,L,roster,2026-10-18
 2245466,Jake Bean,CGY,8479402,1998-06-09,D,search,2026-09-24
+2245473,Jakob Chychrun,WSH,8479345,1998-03-31,D,roster,2026-11-28
 2245477,Dillon Dube,STL,8479346,1998-07-20,C,roster,2026-10-09
 2245478,Pierre-Luc Dubois,WSH,8479400,1998-06-24,C,roster,2026-10-10
 2245479,Dante Fabbro,CBJ,8479371,1998-06-20,D,roster,2026-09-24
