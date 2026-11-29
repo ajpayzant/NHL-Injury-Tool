@@ -2889,3 +2889,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-29T15:30:53Z,2026-11-29,1d458c9d5cac8cea,2279395,Guillaume Brisebois,VAN,status_changed,IR. Expected to be out until at least Nov 29 -> IR. Expected to be out until at least Dec 7
 2026-11-29T16:30:56Z,2026-11-29,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,status_changed,IR. Expected to be out until at least Nov 29 -> IR. Expected to be out until at least Dec 30
 2026-11-29T17:15:49Z,2026-11-29,b66fb458b2e4378a,2845320,Filip Chytil,VAN,type_changed,Undisclosed -> Upper Body
+2026-11-29T18:15:55Z,2026-11-29,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 6
+2026-11-29T18:15:55Z,2026-11-29,fef14f0f85fac57a,2921716,Jordan Greenway,CHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
+2026-11-29T18:15:55Z,2026-11-29,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 6
+2026-11-29T18:15:55Z,2026-11-29,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
