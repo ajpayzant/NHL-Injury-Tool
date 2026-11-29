@@ -2837,3 +2837,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-29T03:15:55Z,2026-11-28,0f4422b334930624,2245515,Mikhail Sergachev,UTA,opened,Lower Body - Day-to-Day
 2026-11-29T03:15:55Z,2026-11-28,4978ef962bd934a9,29088530,Wyatt Kaiser,CHI,closed,off the report since 2026-11-28
 2026-11-29T04:00:59Z,2026-11-28,8d28c92a95e8b55a,28851236,Nick Blankenburg,TOR,closed,off the report since 2026-11-28
+2026-11-29T04:15:58Z,2026-11-28,087ecb186e3f2c03,2879948,Roope Hintz,DAL,opened,Upper Body - Day-to-Day
+2026-11-29T04:15:58Z,2026-11-28,dbddea6892e26216,2076032,Josh Morrissey,WPG,type_changed,Undisclosed -> Lower Body
