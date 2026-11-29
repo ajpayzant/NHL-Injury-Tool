@@ -2893,3 +2893,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-29T18:15:55Z,2026-11-29,fef14f0f85fac57a,2921716,Jordan Greenway,CHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
 2026-11-29T18:15:55Z,2026-11-29,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 6
 2026-11-29T18:15:55Z,2026-11-29,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
+2026-11-29T19:30:48Z,2026-11-29,beab3fc8aff492b6,28895794,Danila Yurov,MIN,opened,Upper Body - Expected to be out until at least Dec 1
+2026-11-29T19:30:48Z,2026-11-29,7fc2d9c0258e7f1e,29167162,Gavin Brindley,COL,closed,off the report since 2026-11-29
