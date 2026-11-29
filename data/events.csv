@@ -2826,3 +2826,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-28T23:15:54Z,2026-11-28,c6b25c36a74051f2,3116690,Filip Hallander,EDM,status_changed,Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 17
 2026-11-29T00:15:43Z,2026-11-28,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 1
 2026-11-29T00:15:43Z,2026-11-28,7f84a4c735fe1a30,29167273,Matvei Michkov,PHI,opened,Illness - Expected to be out until at least Nov 30
+2026-11-29T01:23:29Z,2026-11-28,0e6aa22cb2bcf3ac,2845125,Owen Tippett,PHI,status_changed,Day-to-Day -> Expected to be out until at least Nov 30
+2026-11-29T01:23:29Z,2026-11-28,dbddea6892e26216,2076032,Josh Morrissey,WPG,opened,Undisclosed - Expected to be out until at least Nov 30
