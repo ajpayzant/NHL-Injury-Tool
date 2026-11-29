@@ -291,6 +291,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 28901948,Dennis Hildeby,TBL,8483710,2001-08-19,G,roster,2026-10-13
 28902928,Nikita Grebenkin,PHI,8483733,2003-05-02,R,roster,2026-09-29
 28902979,Sandis Vilmanis,FLA,8483771,2004-01-23,L,roster,2026-11-07
+28968762,Bobby McMann,SEA,8482259,1996-06-15,C,roster,2026-11-29
 28968763,Marshall Rifai,TOR,8483546,1998-03-16,D,roster,2026-10-22
 28973342,Mikael Pyyhtia,CBJ,8482451,2001-12-17,L,search,2026-09-27
 28974592,Patrick Giles,SJS,8480825,2000-01-03,R,roster,2026-09-28
@@ -335,6 +336,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 29404907,Macklin Celebrini,SJS,8484801,2006-06-13,C,roster,2026-10-05
 29404908,Ivan Demidov,MTL,8484984,2005-12-10,R,roster,2026-09-24
 29404915,Beckett Sennecke,ANA,8484762,2006-01-28,R,roster,2026-11-17
+29404920,Berkly Catton,SEA,8484800,2006-01-14,C,roster,2026-11-29
 29404928,Konsta Helenius,BUF,8484797,2006-05-11,C,roster,2026-10-29
 29406961,Igor Chernyshov,SJS,8484994,2005-11-30,L,roster,2026-10-22
 29407705,Adam Jecho,STL,8484792,2006-03-24,C,search,2026-09-27
