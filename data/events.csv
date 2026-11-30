@@ -2953,3 +2953,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-30T18:15:49Z,2026-11-30,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,type_changed,Upper Body -> Hand
 2026-11-30T18:15:49Z,2026-11-30,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Jan 1
 2026-11-30T18:15:49Z,2026-11-30,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
+2026-11-30T19:00:59Z,2026-11-30,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
+2026-11-30T19:00:59Z,2026-11-30,82e168ef90f561e6,3140308,John Marino,UTA,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 10
+2026-11-30T19:00:59Z,2026-11-30,4b97819943bad913,28895737,Logan Cooley,UTA,opened,Undisclosed - Expected to be out until at least Dec 2
+2026-11-30T19:00:59Z,2026-11-30,17088288dc9056a1,29167166,Daniil But,UTA,opened,Undisclosed - Expected to be out until at least Dec 2
