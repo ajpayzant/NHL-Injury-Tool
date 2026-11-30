@@ -2897,3 +2897,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-29T19:30:48Z,2026-11-29,7fc2d9c0258e7f1e,29167162,Gavin Brindley,COL,closed,off the report since 2026-11-29
 2026-11-29T20:30:41Z,2026-11-29,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 4
 2026-11-29T23:45:55Z,2026-11-29,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,opened,Upper Body - Expected to be out until at least Dec 1
+2026-11-30T01:15:56Z,2026-11-29,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,status_changed,Expected to be out until at least Dec 1 -> Day-to-Day
+2026-11-30T01:15:56Z,2026-11-29,a8c20a1740124445,2094560,Anthony Duclair,NYI,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 13
+2026-11-30T01:15:56Z,2026-11-29,45a385823c97d870,28899626,Elias Pettersson,VAN,opened,Undisclosed - Day-to-Day
