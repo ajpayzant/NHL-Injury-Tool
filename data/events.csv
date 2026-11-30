@@ -2957,3 +2957,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-30T19:00:59Z,2026-11-30,82e168ef90f561e6,3140308,John Marino,UTA,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 10
 2026-11-30T19:00:59Z,2026-11-30,4b97819943bad913,28895737,Logan Cooley,UTA,opened,Undisclosed - Expected to be out until at least Dec 2
 2026-11-30T19:00:59Z,2026-11-30,17088288dc9056a1,29167166,Daniil But,UTA,opened,Undisclosed - Expected to be out until at least Dec 2
+2026-11-30T20:01:00Z,2026-11-30,c80675ee5e2cb41f,2094543,Laurent Brossoit,ANA,opened,Illness - Day-to-Day
+2026-11-30T20:01:00Z,2026-11-30,4c526df05f7e9426,26799102,Zack Bolduc,MTL,opened,Undisclosed - Expected to be out until at least Dec 2
+2026-11-30T20:01:00Z,2026-11-30,c5af25b7fc404d42,28968762,Bobby McMann,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 8
+2026-11-30T20:01:00Z,2026-11-30,c557dfa9dc8086b5,29404920,Berkly Catton,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 6
+2026-11-30T20:01:00Z,2026-11-30,669f072e2d55b9b9,28899550,Artem Duda,UTA,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 2
