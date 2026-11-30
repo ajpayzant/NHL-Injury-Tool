@@ -2942,3 +2942,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-30T15:15:49Z,2026-11-30,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-11-29
 2026-11-30T15:15:49Z,2026-11-30,467d4e3f3de288bd,26802547,Isak Rosen,WPG,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 6
 2026-11-30T15:30:56Z,2026-11-30,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 7
+2026-11-30T16:30:48Z,2026-11-30,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 8
+2026-11-30T16:30:48Z,2026-11-30,7925333ad024552a,2147475,David Pastrnak,BOS,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 5
+2026-11-30T16:30:48Z,2026-11-30,4db95ef986ba2365,2147507,Bryan Rust,PIT,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Nov 30
+2026-11-30T16:30:48Z,2026-11-30,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,Expected to be out until at least Dec 4 -> IR. Expected to be out until at least Dec 5
+2026-11-30T16:30:48Z,2026-11-30,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 1
