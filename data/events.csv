@@ -2916,3 +2916,28 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-30T12:45:52Z,2026-11-30,745f8e86c42e4971,50001174,Jake O'Brien,SEA,closed,off the report since 2026-11-29
 2026-11-30T12:45:52Z,2026-11-30,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,closed,off the report since 2026-11-29
 2026-11-30T12:45:52Z,2026-11-30,620048a7bd273eb4,1282170,Logan Couture,SJS,closed,off the report since 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,7925333ad024552a,2147475,David Pastrnak,BOS,status_changed,Expected to be out until at least Dec 1 -> Day-to-Day
+2026-11-30T15:15:49Z,2026-11-30,fef14f0f85fac57a,2921716,Jordan Greenway,CHI,status_changed,Expected to be out until at least Nov 30 -> Day-to-Day
+2026-11-30T15:15:49Z,2026-11-30,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Expected to be out until at least Nov 30 -> Day-to-Day
+2026-11-30T15:15:49Z,2026-11-30,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,578d841516214bfd,28895755,Denton Mateychuk,CBJ,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
+2026-11-30T15:15:49Z,2026-11-30,ac59d7353e2d4503,26802454,Simon Edvinsson,DET,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,5ecf0de31d3a5ff3,29167190,Jakub Dvorak,LAK,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,beab3fc8aff492b6,28895794,Danila Yurov,MIN,status_changed,Expected to be out until at least Dec 1 -> Day-to-Day
+2026-11-30T15:15:49Z,2026-11-30,c5c898ceb98cd4cf,29102361,Lucas Condotta,MTL,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,c5c898ceb98cd4cf,29102361,Lucas Condotta,MTL,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 27
+2026-11-30T15:15:49Z,2026-11-30,4ab58e058f5b53e2,1770966,Kyle Palmieri,NYI,status_changed,IR. Expected to be out until at least Jun 1 -> IR. Expected to be out until at least Sep 15
+2026-11-30T15:15:49Z,2026-11-30,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 31
+2026-11-30T15:15:49Z,2026-11-30,3802f71216997c70,28978638,Elmer Soderblom,PIT,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 15
+2026-11-30T15:15:49Z,2026-11-30,c7db43d44a79272c,29167287,Quentin Musty,SJS,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,61a51b5deef74ccb,2879747,Kyle Keyser,SJS,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,745f8e86c42e4971,50001174,Jake O'Brien,SEA,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,f647a3bb4a0802d1,29098351,Cole McWard,TOR,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 3
+2026-11-30T15:15:49Z,2026-11-30,fd626d5fe3ebd49f,2233024,Miles Wood,TOR,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 30
+2026-11-30T15:15:49Z,2026-11-30,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,5ffabd583e44135a,26799690,William Villeneuve,TOR,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,67f9a01303a7ba91,2094805,Nate Schmidt,UTA,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 5
+2026-11-30T15:15:49Z,2026-11-30,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-11-29
+2026-11-30T15:15:49Z,2026-11-30,467d4e3f3de288bd,26802547,Isak Rosen,WPG,status_changed,IR. Expected to be out until at least Nov 30 -> IR. Expected to be out until at least Dec 6
