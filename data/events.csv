@@ -2971,3 +2971,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T00:01:04Z,2026-11-30,fc6cfb500cdfff5b,26799816,Logan Stankoven,CAR,type_changed,Undisclosed -> Lower Body
 2026-12-01T00:01:04Z,2026-11-30,fc6cfb500cdfff5b,26799816,Logan Stankoven,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
 2026-12-01T00:01:04Z,2026-11-30,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 14
+2026-12-01T01:00:43Z,2026-11-30,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
+2026-12-01T01:00:43Z,2026-11-30,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
