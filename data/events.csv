@@ -3001,3 +3001,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T14:45:49Z,2026-12-01,17088288dc9056a1,29167166,Daniil But,UTA,status_changed,Expected to be out until at least Dec 2 -> Day-to-Day
 2026-12-01T14:45:49Z,2026-12-01,973b51d3be411b65,1771071,Brendan Gallagher,VAN,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 5
 2026-12-01T14:45:49Z,2026-12-01,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
+2026-12-01T16:01:02Z,2026-12-01,5ada5afa044247d5,2845126,Martin Necas,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
