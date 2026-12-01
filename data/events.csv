@@ -3007,3 +3007,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T17:00:51Z,2026-12-01,e4ae369ebb00e48e,2178853,Erik Cernak,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
 2026-12-01T17:00:51Z,2026-12-01,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-01T17:00:51Z,2026-12-01,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
+2026-12-01T17:16:02Z,2026-12-01,79a82f82d265e157,1897686,Jonathan Huberdeau,CGY,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 15
