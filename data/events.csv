@@ -2974,3 +2974,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T01:00:43Z,2026-11-30,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
 2026-12-01T01:00:43Z,2026-11-30,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
 2026-12-01T03:15:48Z,2026-11-30,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 2
+2026-12-01T05:15:40Z,2026-12-01,dbddea6892e26216,2076032,Josh Morrissey,WPG,closed,off the report since 2026-11-30
