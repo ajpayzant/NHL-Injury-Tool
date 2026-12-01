@@ -2968,3 +2968,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-11-30T21:15:55Z,2026-11-30,67f9a01303a7ba91,2094805,Nate Schmidt,UTA,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 15
 2026-11-30T22:15:51Z,2026-11-30,91dcb25ededba19e,2269082,Kyle Capobianco,DAL,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 12
 2026-11-30T22:15:51Z,2026-11-30,66e93d5a1b0bb5a6,26798994,Colton Dach,EDM,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
+2026-12-01T00:01:04Z,2026-11-30,fc6cfb500cdfff5b,26799816,Logan Stankoven,CAR,type_changed,Undisclosed -> Lower Body
+2026-12-01T00:01:04Z,2026-11-30,fc6cfb500cdfff5b,26799816,Logan Stankoven,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
+2026-12-01T00:01:04Z,2026-11-30,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 14
