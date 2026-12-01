@@ -3004,3 +3004,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T16:01:02Z,2026-12-01,5ada5afa044247d5,2845126,Martin Necas,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-01T16:31:00Z,2026-12-01,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-01T16:31:00Z,2026-12-01,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-01T17:00:51Z,2026-12-01,e4ae369ebb00e48e,2178853,Erik Cernak,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
+2026-12-01T17:00:51Z,2026-12-01,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-01T17:00:51Z,2026-12-01,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
