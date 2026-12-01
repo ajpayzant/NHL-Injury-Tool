@@ -2984,3 +2984,20 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T13:01:05Z,2026-12-01,fef14f0f85fac57a,2921716,Jordan Greenway,CHI,closed,off the report since 2026-11-30
 2026-12-01T13:01:05Z,2026-12-01,0e6aa22cb2bcf3ac,2845125,Owen Tippett,PHI,closed,off the report since 2026-11-30
 2026-12-01T13:01:05Z,2026-12-01,669f072e2d55b9b9,28899550,Artem Duda,UTA,closed,off the report since 2026-11-30
+2026-12-01T14:45:49Z,2026-12-01,b36f6b9b700c1245,29167168,Leo Carlsson,ANA,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 4
+2026-12-01T14:45:49Z,2026-12-01,2664ad8f11ad2a47,2271613,Matt Grzelcyk,BUF,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 10
+2026-12-01T14:45:49Z,2026-12-01,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
+2026-12-01T14:45:49Z,2026-12-01,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,fc6cfb500cdfff5b,26799816,Logan Stankoven,CAR,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,6f78a0b129e47b01,2094538,Tyler Bertuzzi,CHI,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,578d841516214bfd,28895755,Denton Mateychuk,CBJ,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
+2026-12-01T14:45:49Z,2026-12-01,6cd8dc7e1158f3e4,2992271,Alec Regula,EDM,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 20
+2026-12-01T14:45:49Z,2026-12-01,4c526df05f7e9426,26799102,Zack Bolduc,MTL,status_changed,Expected to be out until at least Dec 2 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Expected to be out until at least Dec 2 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
+2026-12-01T14:45:49Z,2026-12-01,61a51b5deef74ccb,2879747,Kyle Keyser,SJS,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 29
+2026-12-01T14:45:49Z,2026-12-01,4b97819943bad913,28895737,Logan Cooley,UTA,status_changed,Expected to be out until at least Dec 2 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,17088288dc9056a1,29167166,Daniil But,UTA,status_changed,Expected to be out until at least Dec 2 -> Day-to-Day
+2026-12-01T14:45:49Z,2026-12-01,973b51d3be411b65,1771071,Brendan Gallagher,VAN,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 5
+2026-12-01T14:45:49Z,2026-12-01,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 3
