@@ -3014,3 +3014,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T18:45:57Z,2026-12-01,8b161406bdcabd2e,2039464,Frederik Andersen,EDM,status_changed,IR. Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Jan 30
 2026-12-01T19:31:01Z,2026-12-01,e1d82897f60a7452,50001158,Roger McQueen,ANA,opened,Illness - Expected to be out until at least Dec 4
 2026-12-01T19:31:01Z,2026-12-01,79a82f82d265e157,1897686,Jonathan Huberdeau,CGY,type_changed,Hip -> Undisclosed
+2026-12-01T20:15:41Z,2026-12-01,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,type_changed,Hand -> Wrist
+2026-12-01T20:15:41Z,2026-12-01,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Apr 1
