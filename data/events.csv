@@ -3021,3 +3021,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T00:15:52Z,2026-12-01,45a385823c97d870,28899626,Elias Pettersson,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 4
 2026-12-02T00:15:52Z,2026-12-01,03f610d9529dbc10,29404919,Zeev Buium,VAN,opened,Lower Body - Expected to be out until at least Dec 4
 2026-12-02T00:30:56Z,2026-12-01,45a385823c97d870,28899626,Elias Pettersson,VAN,status_changed,Expected to be out until at least Dec 4 -> Day-to-Day
+2026-12-02T00:45:49Z,2026-12-01,45a385823c97d870,28899626,Elias Pettersson,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 4
