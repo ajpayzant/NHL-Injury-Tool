@@ -3043,3 +3043,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T15:15:49Z,2026-12-02,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
 2026-12-02T16:30:51Z,2026-12-02,302fa3a374037282,2269089,Conor Garland,CBJ,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 3
 2026-12-02T16:30:51Z,2026-12-02,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 5
+2026-12-02T16:45:51Z,2026-12-02,4c526df05f7e9426,26799102,Zack Bolduc,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-02T16:45:51Z,2026-12-02,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
