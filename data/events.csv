@@ -3032,3 +3032,12 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T08:15:58Z,2026-12-02,087ecb186e3f2c03,2879948,Roope Hintz,DAL,closed,off the report since 2026-12-01
 2026-12-02T13:01:04Z,2026-12-02,66e93d5a1b0bb5a6,26798994,Colton Dach,EDM,closed,off the report since 2026-12-01
 2026-12-02T13:01:04Z,2026-12-02,bf5ec3d5a72cb5db,2000679,Jacob Trouba,SJS,closed,off the report since 2026-12-01
+2026-12-02T15:15:49Z,2026-12-02,e1d82897f60a7452,50001158,Roger McQueen,ANA,status_changed,Expected to be out until at least Dec 4 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,18e32d09feedb42d,29167156,Zach Benson,BUF,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,ff26c20b429a2ec9,1770929,Zach Hyman,EDM,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,45a385823c97d870,28899626,Elias Pettersson,VAN,status_changed,Expected to be out until at least Dec 4 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,03f610d9529dbc10,29404919,Zeev Buium,VAN,status_changed,Expected to be out until at least Dec 4 -> Day-to-Day
+2026-12-02T15:15:49Z,2026-12-02,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Expected to be out until at least Dec 3 -> Day-to-Day
