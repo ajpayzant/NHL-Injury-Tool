@@ -3051,3 +3051,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T18:00:59Z,2026-12-02,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,opened,Chest - Day-to-Day
 2026-12-02T18:00:59Z,2026-12-02,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,opened,Undisclosed - Day-to-Day
 2026-12-02T18:00:59Z,2026-12-02,67f9a01303a7ba91,2094805,Nate Schmidt,UTA,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 5
+2026-12-02T18:31:05Z,2026-12-02,ec98bf6d9cecf4ee,26798940,William Eklund,OTT,status_changed,IR. Expected to be out until at least Jan 5 -> IR. Expected to be out until at least Dec 27
+2026-12-02T18:31:05Z,2026-12-02,f060ae79ad71b6cd,2147651,Warren Foegele,OTT,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Dec 5
