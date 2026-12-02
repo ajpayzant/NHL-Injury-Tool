@@ -3017,3 +3017,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-01T20:15:41Z,2026-12-01,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,type_changed,Hand -> Wrist
 2026-12-01T20:15:41Z,2026-12-01,f396be9a0287d2d1,2076026,Elias Lindholm,BOS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Apr 1
 2026-12-01T22:15:48Z,2026-12-01,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 5
+2026-12-02T00:15:52Z,2026-12-01,ac59d7353e2d4503,26802454,Simon Edvinsson,DET,status_changed,IR. Expected to be out until at least Dec 1 -> IR. Expected to be out until at least Dec 8
+2026-12-02T00:15:52Z,2026-12-01,45a385823c97d870,28899626,Elias Pettersson,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 4
+2026-12-02T00:15:52Z,2026-12-01,03f610d9529dbc10,29404919,Zeev Buium,VAN,opened,Lower Body - Expected to be out until at least Dec 4
