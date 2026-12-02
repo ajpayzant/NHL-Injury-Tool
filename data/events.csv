@@ -3025,3 +3025,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T03:00:56Z,2026-12-01,31254cec7c3b7639,2845684,Casey Mittelstadt,BOS,opened,Lower Body - Day-to-Day
 2026-12-02T03:00:56Z,2026-12-01,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
 2026-12-02T04:00:59Z,2026-12-01,e0b0ad8f801ba230,2879779,Jesper Bratt,NJD,opened,Upper Body - Expected to be out until at least Dec 5
+2026-12-02T05:01:00Z,2026-12-02,0b1428547def425b,2000655,Radek Faksa,DAL,opened,Lower Body - Day-to-Day
+2026-12-02T05:01:00Z,2026-12-02,b6f1257a7c4b431c,29404971,Trevor Connelly,VGK,opened,Lower Body - Day-to-Day
