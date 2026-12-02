@@ -3058,3 +3058,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T21:00:54Z,2026-12-02,0b1428547def425b,2000655,Radek Faksa,DAL,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 17
 2026-12-02T21:15:59Z,2026-12-02,e4ae369ebb00e48e,2178853,Erik Cernak,TBL,status_changed,Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 7
 2026-12-02T22:30:45Z,2026-12-02,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 2 -> IR. Expected to be out until at least Dec 8
+2026-12-02T23:30:59Z,2026-12-02,c557dfa9dc8086b5,29404920,Berkly Catton,SEA,type_changed,Lower Body -> Knee
