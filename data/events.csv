@@ -3088,3 +3088,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-03T16:15:41Z,2026-12-03,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 5
 2026-12-03T16:15:41Z,2026-12-03,f060ae79ad71b6cd,2147651,Warren Foegele,OTT,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 3
 2026-12-03T16:15:41Z,2026-12-03,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,status_changed,IR. Expected to be out until at least Dec 6 -> IR. Expected to be out until at least Dec 3
+2026-12-03T16:45:58Z,2026-12-03,0e274f3c6baf6957,2940934,Andrei Svechnikov,CAR,opened,Undisclosed - Day-to-Day
+2026-12-03T16:45:58Z,2026-12-03,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-03T16:45:58Z,2026-12-03,bb0c702ef1dd30ae,1757713,Taylor Hall,CAR,opened,Undisclosed - Day-to-Day
+2026-12-03T16:45:58Z,2026-12-03,beab3fc8aff492b6,28895794,Danila Yurov,MIN,status_changed,Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 18
