@@ -3095,3 +3095,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-03T17:15:52Z,2026-12-03,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-03T17:15:52Z,2026-12-03,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-03T17:15:52Z,2026-12-03,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 4
+2026-12-03T18:01:10Z,2026-12-03,00e00839e842f8dc,2198423,MacKenzie Blackwood,COL,opened,Undisclosed - Day-to-Day
+2026-12-03T18:01:10Z,2026-12-03,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,opened,Lower Body - Expected to be out until at least Dec 5
+2026-12-03T18:01:10Z,2026-12-03,e0b0ad8f801ba230,2879779,Jesper Bratt,NJD,status_changed,Expected to be out until at least Dec 5 -> Expected to be out until at least Dec 9

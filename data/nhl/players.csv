@@ -139,6 +139,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2198287,Anthony Beauvillier,WSH,8478463,1997-06-08,R,roster,2026-11-24
 2198288,Thomas Chabot,OTT,8478469,1997-01-30,D,roster,2026-10-18
 2198317,Jared McCann,SEA,8477955,1996-05-31,L,roster,2026-10-24
+2198423,MacKenzie Blackwood,COL,8478406,1996-12-09,G,roster,2026-12-03
 2198485,Jonas Siegenthaler,NJD,8478399,1997-05-06,D,roster,2026-10-07
 2233024,Miles Wood,TOR,8477425,1995-09-13,L,roster,2026-10-18
 2245466,Jake Bean,CGY,8479402,1998-06-09,D,search,2026-09-24
@@ -230,6 +231,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 26802514,Emil Martinsen Lilleberg,TBL,8482929,2001-02-02,D,roster (nickname),2026-10-04
 26802547,Isak Rosen,WPG,8482765,2003-03-15,R,roster,2026-11-13
 26802550,Mackie Samoskevich,SEA,8482713,2002-11-15,R,roster,2026-09-27
+26802557,Fedor Svechkov,COL,8482768,2003-04-05,C,roster,2026-12-03
 26802563,William Trudeau,NSH,8482806,2002-10-11,D,roster,2026-10-08
 2831871,Igor Shesterkin,NYR,8478048,1995-12-30,G,roster,2026-10-10
 2831960,Artem Zub,OTT,8482245,1995-10-03,D,roster,2026-09-24
