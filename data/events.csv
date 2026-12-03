@@ -3060,3 +3060,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-02T22:30:45Z,2026-12-02,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 2 -> IR. Expected to be out until at least Dec 8
 2026-12-02T23:30:59Z,2026-12-02,c557dfa9dc8086b5,29404920,Berkly Catton,SEA,type_changed,Lower Body -> Knee
 2026-12-03T00:45:52Z,2026-12-02,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-03T02:45:51Z,2026-12-02,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 4 -> IR. Expected to be out until at least Dec 6
+2026-12-03T02:45:51Z,2026-12-02,17088288dc9056a1,29167166,Daniil But,UTA,status_changed,Day-to-Day -> Expected to be out until at least Dec 3
