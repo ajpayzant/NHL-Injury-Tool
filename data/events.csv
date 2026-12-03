@@ -3102,3 +3102,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-03T19:01:04Z,2026-12-03,03f610d9529dbc10,29404919,Zeev Buium,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
 2026-12-03T19:01:04Z,2026-12-03,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 26
 2026-12-03T20:15:53Z,2026-12-03,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-03T21:30:59Z,2026-12-03,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 10
