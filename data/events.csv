@@ -3092,3 +3092,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-03T16:45:58Z,2026-12-03,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-03T16:45:58Z,2026-12-03,bb0c702ef1dd30ae,1757713,Taylor Hall,CAR,opened,Undisclosed - Day-to-Day
 2026-12-03T16:45:58Z,2026-12-03,beab3fc8aff492b6,28895794,Danila Yurov,MIN,status_changed,Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 18
+2026-12-03T17:15:52Z,2026-12-03,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-03T17:15:52Z,2026-12-03,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-03T17:15:52Z,2026-12-03,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 4
