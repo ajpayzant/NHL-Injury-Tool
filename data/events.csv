@@ -3122,3 +3122,14 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-04T13:01:03Z,2026-12-04,bb0c702ef1dd30ae,1757713,Taylor Hall,CAR,closed,off the report since 2026-12-03
 2026-12-04T13:01:03Z,2026-12-04,00e00839e842f8dc,2198423,MacKenzie Blackwood,COL,closed,off the report since 2026-12-03
 2026-12-04T13:45:57Z,2026-12-04,18e32d09feedb42d,29167156,Zach Benson,BUF,closed,off the report since 2026-12-03
+2026-12-04T14:45:54Z,2026-12-04,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,0e274f3c6baf6957,2940934,Andrei Svechnikov,CAR,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,578d841516214bfd,28895755,Denton Mateychuk,CBJ,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 4 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T14:45:54Z,2026-12-04,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
