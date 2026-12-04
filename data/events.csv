@@ -3143,3 +3143,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-04T18:45:56Z,2026-12-04,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 6
 2026-12-04T19:00:55Z,2026-12-04,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Expected to be out until at least Dec 9 -> Day-to-Day
 2026-12-04T19:00:55Z,2026-12-04,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Expected to be out until at least Dec 6 -> Day-to-Day
+2026-12-04T19:15:56Z,2026-12-04,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 9
+2026-12-04T19:15:56Z,2026-12-04,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 6
