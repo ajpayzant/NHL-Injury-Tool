@@ -3133,3 +3133,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-04T14:45:54Z,2026-12-04,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
 2026-12-04T14:45:54Z,2026-12-04,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
 2026-12-04T14:45:54Z,2026-12-04,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Expected to be out until at least Dec 5 -> Day-to-Day
+2026-12-04T15:46:01Z,2026-12-04,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
+2026-12-04T15:46:01Z,2026-12-04,c1fbe66076bb8c9b,2245477,Dillon Dube,STL,status_changed,IR. Expected to be out until at least Dec 4 -> IR. Expected to be out until at least Dec 13
+2026-12-04T15:46:01Z,2026-12-04,17088288dc9056a1,29167166,Daniil But,UTA,closed,off the report since 2026-12-03
