@@ -3108,3 +3108,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-04T00:45:57Z,2026-12-03,e0b0ad8f801ba230,2879779,Jesper Bratt,NJD,type_changed,Upper Body -> Face
 2026-12-04T00:45:57Z,2026-12-03,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,reopened,was marked returned 2026-11-30
 2026-12-04T00:45:57Z,2026-12-03,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,IR. Expected to be out until at least Nov 30 -> Expected to be out until at least Dec 5
+2026-12-04T01:45:49Z,2026-12-03,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-04T01:45:49Z,2026-12-03,ac59d7353e2d4503,26802454,Simon Edvinsson,DET,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 5
