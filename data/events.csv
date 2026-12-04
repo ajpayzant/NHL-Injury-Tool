@@ -3103,3 +3103,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-03T19:01:04Z,2026-12-03,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 26
 2026-12-03T20:15:53Z,2026-12-03,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
 2026-12-03T21:30:59Z,2026-12-03,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 3 -> IR. Expected to be out until at least Dec 10
+2026-12-04T00:45:57Z,2026-12-03,0e274f3c6baf6957,2940934,Andrei Svechnikov,CAR,type_changed,Undisclosed -> Lower Body
+2026-12-04T00:45:57Z,2026-12-03,0e274f3c6baf6957,2940934,Andrei Svechnikov,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 5
+2026-12-04T00:45:57Z,2026-12-03,e0b0ad8f801ba230,2879779,Jesper Bratt,NJD,type_changed,Upper Body -> Face
+2026-12-04T00:45:57Z,2026-12-03,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,reopened,was marked returned 2026-11-30
+2026-12-04T00:45:57Z,2026-12-03,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,IR. Expected to be out until at least Nov 30 -> Expected to be out until at least Dec 5
