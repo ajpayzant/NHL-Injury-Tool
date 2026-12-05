@@ -3193,3 +3193,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T20:01:03Z,2026-12-05,96b012383230843f,28901958,Amadeus Lombardi,NJD,type_changed,Head -> Concussion
 2026-12-05T20:01:03Z,2026-12-05,96b012383230843f,28901958,Amadeus Lombardi,NJD,status_changed,Expected to be out until at least Dec 7 -> Expected to be out until at least Dec 12
 2026-12-05T20:01:03Z,2026-12-05,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 7
+2026-12-05T21:01:01Z,2026-12-05,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
+2026-12-05T21:01:01Z,2026-12-05,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-05T21:01:01Z,2026-12-05,be0cd4f608b70046,2178823,Noah Hanifin,VGK,type_changed,Undisclosed -> Upper Body
