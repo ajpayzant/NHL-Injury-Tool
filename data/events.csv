@@ -3157,3 +3157,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T02:45:49Z,2026-12-04,bf2609acd9d9f35f,3158655,Mattias Samuelsson,BUF,status_changed,Day-to-Day -> Expected to be out until at least Jan 4
 2026-12-05T03:30:53Z,2026-12-04,e1d82897f60a7452,50001158,Roger McQueen,ANA,status_changed,Day-to-Day -> Expected to be out until at least Dec 6
 2026-12-05T03:30:53Z,2026-12-04,8850980b2f487daa,28895754,Kevin Korchinski,CHI,opened,Undisclosed - Day-to-Day
+2026-12-05T04:00:44Z,2026-12-04,745f8e86c42e4971,50001174,Jake O'Brien,SEA,closed,off the report since 2026-12-04
