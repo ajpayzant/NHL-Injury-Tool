@@ -3196,3 +3196,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T21:01:01Z,2026-12-05,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-05T21:01:01Z,2026-12-05,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
 2026-12-05T21:01:01Z,2026-12-05,be0cd4f608b70046,2178823,Noah Hanifin,VGK,type_changed,Undisclosed -> Upper Body
+2026-12-05T22:01:00Z,2026-12-05,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 15
+2026-12-05T22:01:00Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 12
