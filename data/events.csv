@@ -3198,3 +3198,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T21:01:01Z,2026-12-05,be0cd4f608b70046,2178823,Noah Hanifin,VGK,type_changed,Undisclosed -> Upper Body
 2026-12-05T22:01:00Z,2026-12-05,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 15
 2026-12-05T22:01:00Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 12
+2026-12-05T23:00:50Z,2026-12-05,bf2609acd9d9f35f,3158655,Mattias Samuelsson,BUF,status_changed,Expected to be out until at least Jan 4 -> IR. Expected to be out until at least Jan 4
+2026-12-05T23:00:50Z,2026-12-05,e4a8ea75da0a3bbe,2198423,MacKenzie Blackwood,COL,opened,Ankle - Expected to be out until at least Dec 14
+2026-12-05T23:00:50Z,2026-12-05,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,opened,Undisclosed - IR. Expected to be out until at least Dec 8
+2026-12-05T23:00:50Z,2026-12-05,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,type_changed,Undisclosed -> Upper Body
+2026-12-05T23:00:50Z,2026-12-05,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,type_changed,Undisclosed -> Lower Body
+2026-12-05T23:00:50Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,type_changed,Undisclosed -> Lower Body
+2026-12-05T23:00:50Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 7
+2026-12-05T23:00:50Z,2026-12-05,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,type_changed,Undisclosed -> Lower Body
