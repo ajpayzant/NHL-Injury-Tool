@@ -3165,3 +3165,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T08:00:53Z,2026-12-05,b36f6b9b700c1245,29167168,Leo Carlsson,ANA,closed,off the report since 2026-12-04
 2026-12-05T08:00:53Z,2026-12-05,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,closed,off the report since 2026-12-04
 2026-12-05T14:45:49Z,2026-12-05,45a385823c97d870,28899626,Elias Pettersson,VAN,closed,off the report since 2026-12-04
+2026-12-05T16:45:53Z,2026-12-05,e1d82897f60a7452,50001158,Roger McQueen,ANA,status_changed,Expected to be out until at least Dec 6 -> Day-to-Day
+2026-12-05T16:45:53Z,2026-12-05,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
+2026-12-05T16:45:53Z,2026-12-05,0e274f3c6baf6957,2940934,Andrei Svechnikov,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
+2026-12-05T16:45:53Z,2026-12-05,ff26c20b429a2ec9,1770929,Zach Hyman,EDM,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 12
+2026-12-05T16:45:53Z,2026-12-05,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 7 -> Expected to be out until at least Dec 10
+2026-12-05T16:45:53Z,2026-12-05,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,status_changed,Expected to be out until at least Dec 6 -> Day-to-Day
+2026-12-05T16:45:53Z,2026-12-05,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 7
