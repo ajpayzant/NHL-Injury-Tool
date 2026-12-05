@@ -3162,3 +3162,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T04:30:53Z,2026-12-04,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 9
 2026-12-05T05:45:45Z,2026-12-05,1dc0e8af759f3230,1897644,Brenden Dillon,NJD,closed,off the report since 2026-12-04
 2026-12-05T07:30:53Z,2026-12-05,8f9b79fcf37068fe,2992094,Connor Dewar,PIT,closed,off the report since 2026-12-04
+2026-12-05T08:00:53Z,2026-12-05,b36f6b9b700c1245,29167168,Leo Carlsson,ANA,closed,off the report since 2026-12-04
+2026-12-05T08:00:53Z,2026-12-05,c3630cb8b169f38f,2921433,Kiefer Sherwood,SJS,closed,off the report since 2026-12-04
