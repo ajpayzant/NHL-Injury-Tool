@@ -3149,3 +3149,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-04T21:45:50Z,2026-12-04,be0cd4f608b70046,2178823,Noah Hanifin,VGK,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 8
 2026-12-04T21:45:50Z,2026-12-04,0323306c77a5d4d8,1770996,Mark Stone,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-04T21:45:50Z,2026-12-04,467d4e3f3de288bd,26802547,Isak Rosen,WPG,status_changed,IR. Expected to be out until at least Dec 6 -> IR. Expected to be out until at least Dec 5
+2026-12-05T00:45:44Z,2026-12-04,bf2609acd9d9f35f,3158655,Mattias Samuelsson,BUF,opened,Undisclosed - Day-to-Day
+2026-12-05T00:45:44Z,2026-12-04,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,reopened,was marked returned 2026-12-02
+2026-12-05T00:45:44Z,2026-12-04,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,type_changed,Chest -> Upper Body
+2026-12-05T00:45:44Z,2026-12-04,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 6
