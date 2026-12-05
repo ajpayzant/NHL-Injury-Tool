@@ -3178,3 +3178,15 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T17:45:58Z,2026-12-05,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
 2026-12-05T17:45:58Z,2026-12-05,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
 2026-12-05T17:45:58Z,2026-12-05,2f7a00634fc054a2,50054747,Gavin McKenna,TOR,opened,Undisclosed - Day-to-Day
+2026-12-05T18:45:40Z,2026-12-05,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 9
+2026-12-05T18:45:40Z,2026-12-05,ac59d7353e2d4503,26802454,Simon Edvinsson,DET,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 9
+2026-12-05T18:45:40Z,2026-12-05,43caedaeca4e2ca3,29237433,William Wallinder,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 9
+2026-12-05T18:45:40Z,2026-12-05,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 8
+2026-12-05T18:45:40Z,2026-12-05,4c526df05f7e9426,26799102,Zack Bolduc,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 6
+2026-12-05T18:45:40Z,2026-12-05,cd56068a174ac6c9,2000667,Mike Matheson,MTL,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 6
+2026-12-05T18:45:40Z,2026-12-05,ce3cc618f59d5918,1765199,Nino Niederreiter,NSH,opened,Not Injury Related - Expected to be out until at least Dec 6
+2026-12-05T18:45:40Z,2026-12-05,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 8
+2026-12-05T18:45:40Z,2026-12-05,85b0a1f621572a92,3140864,Nicholas Robertson,PIT,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 8
+2026-12-05T18:45:40Z,2026-12-05,7e60cc379ba32b1a,2147516,Nick Schmaltz,UTA,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 10
+2026-12-05T18:45:40Z,2026-12-05,67f9a01303a7ba91,2094805,Nate Schmidt,UTA,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 10
+2026-12-05T18:45:40Z,2026-12-05,973b51d3be411b65,1771071,Brendan Gallagher,VAN,status_changed,IR. Expected to be out until at least Dec 5 -> IR. Expected to be out until at least Dec 12
