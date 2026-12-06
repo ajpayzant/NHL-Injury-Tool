@@ -3206,3 +3206,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-05T23:00:50Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,type_changed,Undisclosed -> Lower Body
 2026-12-05T23:00:50Z,2026-12-05,56f1d6350be3c128,1685405,Victor Hedman,TBL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 7
 2026-12-05T23:00:50Z,2026-12-05,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,type_changed,Undisclosed -> Lower Body
+2026-12-06T00:01:07Z,2026-12-05,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
+2026-12-06T00:01:07Z,2026-12-05,638c364ada25fcfa,2147652,Brett Pesce,NJD,opened,Neck - Day-to-Day
+2026-12-06T00:01:07Z,2026-12-05,017f5333d69ba0f1,3116695,Adam Fox,NYR,status_changed,Day-to-Day -> Expected to be out until at least Dec 7
+2026-12-06T00:01:07Z,2026-12-05,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,type_changed,Undisclosed -> Lower Body
+2026-12-06T00:01:07Z,2026-12-05,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 14
+2026-12-06T00:01:07Z,2026-12-05,2f7a00634fc054a2,50054747,Gavin McKenna,TOR,type_changed,Undisclosed -> Upper Body
+2026-12-06T00:01:07Z,2026-12-05,2f7a00634fc054a2,50054747,Gavin McKenna,TOR,status_changed,Day-to-Day -> Expected to be out until at least Dec 9
+2026-12-06T00:01:07Z,2026-12-05,22f88177ec61feef,1899082,Nic Dowd,VGK,opened,Lower Body - Expected to be out until at least Dec 8
