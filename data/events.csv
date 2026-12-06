@@ -3263,3 +3263,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-06T21:15:59Z,2026-12-06,687c3e65e27cfe06,2921244,Mason Marchment,SJS,opened,Lower Body - Expected to be out until at least Dec 8
 2026-12-06T21:15:59Z,2026-12-06,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-06T22:30:48Z,2026-12-06,ce3cc618f59d5918,1765199,Nino Niederreiter,NSH,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
+2026-12-06T23:26:22Z,2026-12-06,dc7bb40e3a6fd8ff,2147651,Warren Foegele,OTT,type_changed,Upper Body -> Jaw
+2026-12-06T23:26:22Z,2026-12-06,dc7bb40e3a6fd8ff,2147651,Warren Foegele,OTT,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Jan 18
