@@ -3222,3 +3222,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-06T04:00:52Z,2026-12-05,dc7bb40e3a6fd8ff,2147651,Warren Foegele,OTT,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
 2026-12-06T04:00:52Z,2026-12-05,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
 2026-12-06T04:00:52Z,2026-12-05,302fa3a374037282,2269089,Conor Garland,CBJ,closed,off the report since 2026-12-05
+2026-12-06T06:00:55Z,2026-12-06,e1d82897f60a7452,50001158,Roger McQueen,ANA,closed,off the report since 2026-12-05
+2026-12-06T06:00:55Z,2026-12-06,31254cec7c3b7639,2845684,Casey Mittelstadt,BOS,closed,off the report since 2026-12-05
