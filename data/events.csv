@@ -3256,3 +3256,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-06T15:00:53Z,2026-12-06,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,Expected to be out until at least Dec 8 -> Expected to be out until at least Dec 12
 2026-12-06T17:01:03Z,2026-12-06,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-06T17:01:03Z,2026-12-06,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-06T18:01:05Z,2026-12-06,4e08f144b1a0fa5c,28899575,Ryan Greene,CHI,opened,Illness - Expected to be out until at least Dec 8
+2026-12-06T18:01:05Z,2026-12-06,28730482b20e13e5,2245517,Logan Stanley,NYI,opened,Personal - Day-to-Day
+2026-12-06T18:01:05Z,2026-12-06,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
