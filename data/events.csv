@@ -3260,3 +3260,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-06T18:01:05Z,2026-12-06,28730482b20e13e5,2245517,Logan Stanley,NYI,opened,Personal - Day-to-Day
 2026-12-06T18:01:05Z,2026-12-06,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
 2026-12-06T19:01:04Z,2026-12-06,b081f3c715626f43,26560459,Hendrix Lapierre,PIT,opened,Undisclosed - Expected to be out until at least Dec 8
+2026-12-06T21:15:59Z,2026-12-06,687c3e65e27cfe06,2921244,Mason Marchment,SJS,opened,Lower Body - Expected to be out until at least Dec 8
+2026-12-06T21:15:59Z,2026-12-06,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
