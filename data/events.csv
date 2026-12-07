@@ -3296,3 +3296,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T17:30:46Z,2026-12-07,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
 2026-12-07T17:30:46Z,2026-12-07,03f610d9529dbc10,29404919,Zeev Buium,VAN,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 14
 2026-12-07T17:30:46Z,2026-12-07,1d993f800bd9c278,2845708,Elias Pettersson,VAN,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 10
+2026-12-07T17:45:57Z,2026-12-07,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
+2026-12-07T17:45:57Z,2026-12-07,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-07T17:45:57Z,2026-12-07,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 19 -> Expected to be out until at least Dec 15
