@@ -3302,3 +3302,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T18:15:57Z,2026-12-07,c1fbe66076bb8c9b,2245477,Dillon Dube,STL,status_changed,IR. Expected to be out until at least Dec 13 -> IR. Expected to be out until at least Jan 2
 2026-12-07T18:15:57Z,2026-12-07,9edb31f502dcddeb,2987952,Tyler Tucker,STL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 27
 2026-12-07T18:30:55Z,2026-12-07,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 27
+2026-12-07T19:45:59Z,2026-12-07,89adcc02fb96dc7b,28895766,Lian Bichsel,DAL,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 27
+2026-12-07T19:45:59Z,2026-12-07,88cfec4a0c3148c9,1685404,Matt Duchene,DAL,status_changed,IR. Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Dec 27
+2026-12-07T19:45:59Z,2026-12-07,0b1428547def425b,2000655,Radek Faksa,DAL,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Feb 8
+2026-12-07T19:45:59Z,2026-12-07,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,type_changed,Lower Body -> Upper Body
+2026-12-07T19:45:59Z,2026-12-07,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-07T19:45:59Z,2026-12-07,1d993f800bd9c278,2845708,Elias Pettersson,VAN,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 26
+2026-12-07T19:45:59Z,2026-12-07,03f610d9529dbc10,29404919,Zeev Buium,VAN,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Jan 2
+2026-12-07T19:45:59Z,2026-12-07,973b51d3be411b65,1771071,Brendan Gallagher,VAN,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 16
