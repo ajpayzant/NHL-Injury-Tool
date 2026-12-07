@@ -3274,3 +3274,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T05:15:49Z,2026-12-07,4e03fcba0d21c13b,2845705,Josh Norris,BUF,opened,Illness - Day-to-Day
 2026-12-07T09:30:51Z,2026-12-07,9e5628f507db51c6,2271612,A.J. Greer,ANA,closed,off the report since 2026-12-06
 2026-12-07T10:30:59Z,2026-12-07,ac59d7353e2d4503,26802454,Simon Edvinsson,DET,closed,off the report since 2026-12-06
+2026-12-07T14:30:52Z,2026-12-07,4e08f144b1a0fa5c,28899575,Ryan Greene,CHI,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,ce3cc618f59d5918,1765199,Nino Niederreiter,NSH,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,b081f3c715626f43,26560459,Hendrix Lapierre,PIT,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,687c3e65e27cfe06,2921244,Mason Marchment,SJS,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-07T14:30:52Z,2026-12-07,6e47f0f5e11e53b4,2260804,Pavel Buchnevich,STL,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
