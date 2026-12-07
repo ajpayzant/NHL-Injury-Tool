@@ -3299,3 +3299,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T17:45:57Z,2026-12-07,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 8
 2026-12-07T17:45:57Z,2026-12-07,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
 2026-12-07T17:45:57Z,2026-12-07,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 19 -> Expected to be out until at least Dec 15
+2026-12-07T18:15:57Z,2026-12-07,c1fbe66076bb8c9b,2245477,Dillon Dube,STL,status_changed,IR. Expected to be out until at least Dec 13 -> IR. Expected to be out until at least Jan 2
+2026-12-07T18:15:57Z,2026-12-07,9edb31f502dcddeb,2987952,Tyler Tucker,STL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 27
