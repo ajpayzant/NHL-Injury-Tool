@@ -3313,3 +3313,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T20:45:38Z,2026-12-07,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 26
 2026-12-07T21:01:03Z,2026-12-07,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 10
 2026-12-07T22:30:46Z,2026-12-07,dc7bb40e3a6fd8ff,2147651,Warren Foegele,OTT,status_changed,Expected to be out until at least Jan 18 -> IR. Expected to be out until at least Jan 18
+2026-12-07T23:31:01Z,2026-12-07,88cfec4a0c3148c9,1685404,Matt Duchene,DAL,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 12
+2026-12-07T23:31:01Z,2026-12-07,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Jan 3
