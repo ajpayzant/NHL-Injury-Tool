@@ -3285,3 +3285,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T15:30:56Z,2026-12-07,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 10
 2026-12-07T16:01:03Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,type_changed,Undisclosed -> Lower Body
 2026-12-07T16:01:03Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Jan 26
+2026-12-07T16:15:42Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Jan 26 -> IR. Expected to be out until at least Jan 26
