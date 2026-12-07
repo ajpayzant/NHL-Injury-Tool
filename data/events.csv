@@ -3286,3 +3286,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T16:01:03Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,type_changed,Undisclosed -> Lower Body
 2026-12-07T16:01:03Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Jan 26
 2026-12-07T16:15:42Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Jan 26 -> IR. Expected to be out until at least Jan 26
+2026-12-07T16:30:52Z,2026-12-07,8850980b2f487daa,28895754,Kevin Korchinski,CHI,type_changed,Undisclosed -> Upper Body
