@@ -3287,3 +3287,12 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T16:01:03Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Jan 26
 2026-12-07T16:15:42Z,2026-12-07,6163b5fe2a18fcef,26802514,Emil Martinsen Lilleberg,TBL,status_changed,Expected to be out until at least Jan 26 -> IR. Expected to be out until at least Jan 26
 2026-12-07T16:30:52Z,2026-12-07,8850980b2f487daa,28895754,Kevin Korchinski,CHI,type_changed,Undisclosed -> Upper Body
+2026-12-07T17:30:46Z,2026-12-07,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,Day-to-Day -> Expected to be out until at least Dec 9
+2026-12-07T17:30:46Z,2026-12-07,28730482b20e13e5,2245517,Logan Stanley,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-07T17:30:46Z,2026-12-07,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 29
+2026-12-07T17:30:46Z,2026-12-07,e4ae369ebb00e48e,2178853,Erik Cernak,TBL,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 10
+2026-12-07T17:30:46Z,2026-12-07,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-07T17:30:46Z,2026-12-07,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-07T17:30:46Z,2026-12-07,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-07T17:30:46Z,2026-12-07,03f610d9529dbc10,29404919,Zeev Buium,VAN,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 14
+2026-12-07T17:30:46Z,2026-12-07,1d993f800bd9c278,2845708,Elias Pettersson,VAN,status_changed,IR. Expected to be out until at least Dec 7 -> IR. Expected to be out until at least Dec 10
