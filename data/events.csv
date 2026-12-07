@@ -3267,3 +3267,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-06T23:26:22Z,2026-12-06,dc7bb40e3a6fd8ff,2147651,Warren Foegele,OTT,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Jan 18
 2026-12-07T00:30:55Z,2026-12-06,4c526df05f7e9426,26799102,Zack Bolduc,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
 2026-12-07T00:30:55Z,2026-12-06,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,opened,Undisclosed - Expected to be out until at least Dec 8
+2026-12-07T01:30:52Z,2026-12-06,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,type_changed,Undisclosed -> Rest
