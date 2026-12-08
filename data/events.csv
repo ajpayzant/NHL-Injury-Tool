@@ -3347,3 +3347,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T18:01:04Z,2026-12-08,b081f3c715626f43,26560459,Hendrix Lapierre,PIT,type_changed,Undisclosed -> Lower Body
 2026-12-08T18:31:00Z,2026-12-08,013f764c7af21772,2197870,Evan Rodrigues,NJD,opened,Illness - Day-to-Day
 2026-12-08T18:31:00Z,2026-12-08,f647a3bb4a0802d1,29098351,Cole McWard,TOR,status_changed,IR. Expected to be out until at least Dec 13 -> IR. Expected to be out until at least Dec 9
+2026-12-08T18:45:58Z,2026-12-08,91dcb25ededba19e,2269082,Kyle Capobianco,DAL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 20
+2026-12-08T18:45:58Z,2026-12-08,75507175df61d299,2845131,Cody Glass,NJD,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-08T18:45:58Z,2026-12-08,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,Day-to-Day -> Expected to be out until at least Jan 12
