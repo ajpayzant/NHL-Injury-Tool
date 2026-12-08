@@ -3355,3 +3355,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T20:45:58Z,2026-12-08,687c3e65e27cfe06,2921244,Mason Marchment,SJS,status_changed,Day-to-Day -> Expected to be out until at least Dec 9
 2026-12-08T21:01:04Z,2026-12-08,d877e9ecae09cad6,1897821,Mika Zibanejad,NYR,opened,Personal - IR. Expected to be out until at least Dec 11
 2026-12-08T21:15:51Z,2026-12-08,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,type_changed,Illness -> Undisclosed
+2026-12-08T23:16:00Z,2026-12-08,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 11
+2026-12-08T23:16:00Z,2026-12-08,96b012383230843f,28901958,Amadeus Lombardi,NJD,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 12
+2026-12-08T23:16:00Z,2026-12-08,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 12
