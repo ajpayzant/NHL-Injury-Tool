@@ -3337,3 +3337,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T14:31:00Z,2026-12-08,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
 2026-12-08T14:31:00Z,2026-12-08,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
 2026-12-08T14:31:00Z,2026-12-08,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T16:31:01Z,2026-12-08,2f7a00634fc054a2,50054747,Gavin McKenna,TOR,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 12
+2026-12-08T16:31:01Z,2026-12-08,ca5be578d0498fea,28968763,Marshall Rifai,TOR,status_changed,IR. Expected to be out until at least Dec 19 -> IR. Expected to be out until at least Dec 29
+2026-12-08T16:31:01Z,2026-12-08,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,opened,Upper Body - Day-to-Day
