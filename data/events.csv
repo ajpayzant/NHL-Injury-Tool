@@ -3321,3 +3321,19 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T06:01:00Z,2026-12-08,43caedaeca4e2ca3,29237433,William Wallinder,DET,closed,off the report since 2026-12-07
 2026-12-08T08:01:07Z,2026-12-08,017f5333d69ba0f1,3116695,Adam Fox,NYR,closed,off the report since 2026-12-07
 2026-12-08T09:15:54Z,2026-12-08,caebf3f145fd6c6d,2940996,Rasmus Sandin,WSH,closed,off the report since 2026-12-07
+2026-12-08T14:31:00Z,2026-12-08,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 12
+2026-12-08T14:31:00Z,2026-12-08,75507175df61d299,2845131,Cody Glass,NJD,status_changed,Expected to be out until at least Dec 9 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,Expected to be out until at least Dec 9 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,28730482b20e13e5,2245517,Logan Stanley,NYI,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,ab6af1c64a1724ae,2845695,Eeli Tolvanen,NYR,status_changed,Expected to be out until at least Dec 8 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,3802f71216997c70,28978638,Elmer Soderblom,PIT,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 12
+2026-12-08T14:31:00Z,2026-12-08,85b0a1f621572a92,3140864,Nicholas Robertson,PIT,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 12
+2026-12-08T14:31:00Z,2026-12-08,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 12
+2026-12-08T14:31:00Z,2026-12-08,7f5118a176605346,29406961,Igor Chernyshov,SJS,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 29
+2026-12-08T14:31:00Z,2026-12-08,c5af25b7fc404d42,28968762,Bobby McMann,SEA,status_changed,IR. Expected to be out until at least Dec 8 -> IR. Expected to be out until at least Dec 10
+2026-12-08T14:31:00Z,2026-12-08,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-08T14:31:00Z,2026-12-08,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
