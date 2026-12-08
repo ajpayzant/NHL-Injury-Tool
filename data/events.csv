@@ -3342,3 +3342,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T16:31:01Z,2026-12-08,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,opened,Upper Body - Day-to-Day
 2026-12-08T17:15:58Z,2026-12-08,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 12
 2026-12-08T17:15:58Z,2026-12-08,a83b0410a26c962c,2831960,Artem Zub,OTT,opened,Personal - Expected to be out until at least Dec 10
+2026-12-08T18:01:04Z,2026-12-08,beab3fc8aff492b6,28895794,Danila Yurov,MIN,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 12
+2026-12-08T18:01:04Z,2026-12-08,8389369b5cf66a42,2198229,Yakov Trenin,MIN,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
+2026-12-08T18:01:04Z,2026-12-08,b081f3c715626f43,26560459,Hendrix Lapierre,PIT,type_changed,Undisclosed -> Lower Body
