@@ -3316,3 +3316,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-07T23:31:01Z,2026-12-07,88cfec4a0c3148c9,1685404,Matt Duchene,DAL,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 12
 2026-12-07T23:31:01Z,2026-12-07,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Jan 3
 2026-12-08T02:31:02Z,2026-12-07,75507175df61d299,2845131,Cody Glass,NJD,opened,Lower Body - Expected to be out until at least Dec 9
+2026-12-08T03:15:54Z,2026-12-07,ab6af1c64a1724ae,2845695,Eeli Tolvanen,NYR,opened,Lower Body - Expected to be out until at least Dec 8
