@@ -3367,3 +3367,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-09T01:15:55Z,2026-12-08,4cb073f8003fed75,26603173,Mavrik Bourque,NSH,opened,Upper Body - Expected to be out until at least Dec 10
 2026-12-09T04:15:38Z,2026-12-08,92ef833583d8e9bf,2094547,William Carrier,CAR,opened,Undisclosed - Day-to-Day
 2026-12-09T04:15:38Z,2026-12-08,7a3069d196745e62,1628807,Lars Eller,FLA,opened,Undisclosed - Day-to-Day
+2026-12-09T05:15:55Z,2026-12-09,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Expected to be out until at least Dec 11 -> Day-to-Day
+2026-12-09T05:15:55Z,2026-12-09,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-09T05:15:55Z,2026-12-09,4cb073f8003fed75,26603173,Mavrik Bourque,NSH,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-09T05:15:55Z,2026-12-09,bb927e910a3d6cf6,50001155,Porter Martone,PHI,status_changed,Expected to be out until at least Dec 11 -> Day-to-Day
+2026-12-09T05:15:55Z,2026-12-09,60fbec413d2ed2ce,26802550,Mackie Samoskevich,SEA,opened,Upper Body - Day-to-Day
