@@ -1,0 +1,122 @@
+player_id,player,position,team,injury_type,status,source_updated
+29700946,Tim Washe,C,ANA,Hamstring,Expected to be out until at least Dec 27,2026-12-08
+2076026,Elias Lindholm,C,BOS,Wrist,IR. Expected to be out until at least Apr 1,2026-12-01
+2845705,Josh Norris,C,BUF,Illness,Day-to-Day,2026-12-06
+3158655,Mattias Samuelsson,D,BUF,Lower Body,IR. Expected to be out until at least Jan 4,2026-12-05
+26799243,Tyson Kozak,C,BUF,Undisclosed,IR. Expected to be out until at least Dec 10,2026-12-03
+2271613,Matt Grzelcyk,D,BUF,Lower Body,IR. Expected to be out until at least Dec 10,2026-12-01
+28895775,Noah Ostlund,C,BUF,Undisclosed,IR. Expected to be out until at least Jan 2,2026-11-27
+26799324,Brennan Othmann,LW,CGY,Upper Body,IR. Expected to be out until at least Dec 26,2026-12-07
+1897686,Jonathan Huberdeau,LW,CGY,Undisclosed,IR. Expected to be out until at least Dec 15,2026-12-01
+2991366,Kevin Bahl,D,CGY,Achilles,IR. Expected to be out until at least Sep 15,2026-11-08
+2094547,William Carrier,LW,CAR,Undisclosed,Day-to-Day,2026-12-08
+2147336,Nikolaj Ehlers,LW,CAR,Lower Body,Day-to-Day,2026-12-08
+28895754,Kevin Korchinski,D,CHI,Upper Body,IR. Expected to be out until at least Dec 12,2026-12-08
+3130083,Bowen Byram,D,CHI,Upper Body,IR. Expected to be out until at least Dec 27,2026-12-07
+1240390,Patrick Kane,RW,CHI,Lower Body,IR. Expected to be out until at least Dec 12,2026-12-06
+29167155,Connor Bedard,C,CHI,Shoulder,IR. Expected to be out until at least Mar 23,2026-11-23
+26802557,Fedor Svechkov,C,COL,Lower Body,Expected to be out until at least Dec 12,2026-12-08
+2198423,MacKenzie Blackwood,G,COL,Ankle,Expected to be out until at least Dec 14,2026-12-05
+26799321,Zachary L'Heureux,LW,COL,Upper Body,IR. Expected to be out until at least Dec 27,2026-12-01
+2076027,Nathan MacKinnon,C,COL,Lower Body,IR. Expected to be out until at least Feb 13,2026-11-28
+2147300,Josh Manson,D,COL,Ankle,IR. Expected to be out until at least Dec 27,2026-11-09
+2992501,Mathieu Olivier,RW,CBJ,Upper Body,IR. Expected to be out until at least Dec 13,2026-12-03
+2269082,Kyle Capobianco,D,DAL,Leg,IR. Expected to be out until at least Dec 20,2026-12-08
+28895766,Lian Bichsel,D,DAL,Lower Body,IR. Expected to be out until at least Dec 27,2026-12-07
+2000655,Radek Faksa,C,DAL,Lower Body,IR. Expected to be out until at least Feb 8,2026-12-07
+1685404,Matt Duchene,C,DAL,Abdomen,IR. Expected to be out until at least Jan 12,2026-12-07
+2845124,Michael Rasmussen,C,DET,Lower Body,Expected to be out until at least Dec 15,2026-12-07
+2275417,Sam Montembeault,G,DET,Lower Body,IR. Expected to be out until at least Dec 9,2026-12-05
+2879768,Mason Appleton,C,DET,Undisclosed,IR. Expected to be out until at least Dec 9,2026-12-04
+1770929,Zach Hyman,LW,EDM,Impaired Vision,IR. Expected to be out until at least Dec 12,2026-12-05
+2039464,Frederik Andersen,G,EDM,Knee,IR. Expected to be out until at least Jan 30,2026-12-01
+2992271,Alec Regula,D,EDM,Undisclosed,IR. Expected to be out until at least Dec 20,2026-12-01
+3116690,Filip Hallander,C,EDM,Knee,IR. Expected to be out until at least Dec 17,2026-11-28
+2197831,Mattias Janmark,C,EDM,Undisclosed,IR. Expected to be out until at least Dec 27,2026-11-28
+1628807,Lars Eller,C,FLA,Undisclosed,Day-to-Day,2026-12-08
+2147165,Garnet Hathaway,RW,FLA,Lower Body,Expected to be out until at least Dec 15,2026-12-07
+2858572,Jonah Gadjovich,LW,FLA,Neck,IR. Expected to be out until at least Dec 12,2026-11-22
+2197823,Erik Gustafsson,D,LAK,Hand,IR. Expected to be out until at least Dec 20,2026-11-23
+28895794,Danila Yurov,RW,MIN,Upper Body,IR. Expected to be out until at least Dec 12,2026-12-08
+2198229,Yakov Trenin,C,MIN,Lower Body,IR. Expected to be out until at least Dec 26,2026-12-08
+2000666,Olli Maatta,D,MIN,Upper Body,IR. Expected to be out until at least Dec 12,2026-12-08
+29404908,Ivan Demidov,RW,MTL,Undisclosed,Day-to-Day,2026-12-08
+26799102,Zack Bolduc,RW,MTL,Undisclosed,Expected to be out until at least Dec 14,2026-12-06
+2000667,Mike Matheson,D,MTL,Lower Body,IR. Expected to be out until at least Dec 12,2026-12-06
+1966327,Chris Kreider,LW,MTL,Lower Body,IR. Expected to be out until at least Jan 2,2026-11-15
+26603173,Mavrik Bourque,C,NSH,Upper Body,Day-to-Day,2026-12-08
+2147652,Brett Pesce,D,NJD,Neck,IR. Expected to be out until at least Jan 12,2026-12-08
+2197870,Evan Rodrigues,C,NJD,Illness,Day-to-Day,2026-12-08
+2845131,Cody Glass,C,NJD,Lower Body,Expected to be out until at least Dec 12,2026-12-08
+28901958,Amadeus Lombardi,C,NJD,Concussion,IR. Expected to be out until at least Dec 12,2026-12-08
+3103731,Johnathan Kovacevic,D,NJD,Ankle,IR. Expected to be out until at least Dec 26,2026-12-04
+2879779,Jesper Bratt,LW,NJD,Face,IR. Expected to be out until at least Dec 9,2026-12-04
+2076028,Anthony Mantha,RW,NJD,Neck,IR. Expected to be out until at least Dec 17,2026-11-17
+2245517,Logan Stanley,D,NYI,Personal,Day-to-Day,2026-12-08
+2076037,Ryan Pulock,D,NYI,Shoulder,Day-to-Day,2026-12-08
+1770966,Kyle Palmieri,C,NYI,Knee,IR. Expected to be out until at least Sep 15,2026-11-30
+2094560,Anthony Duclair,LW,NYI,Lower Body,IR. Expected to be out until at least Dec 30,2026-11-29
+3166632,Alexander Romanov,D,NYI,Knee,IR. Expected to be out until at least Apr 8,2026-10-19
+2845695,Eeli Tolvanen,RW,NYR,Lower Body,IR. Expected to be out until at least Dec 15,2026-12-08
+26640187,Pavel Dorofeyev,RW,NYR,Lower Body,IR. Expected to be out until at least Dec 27,2026-12-05
+29167308,Gabe Perreault,RW,NYR,Lower Body,IR. Expected to be out until at least Dec 31,2026-11-26
+50066703,Alberts Smits,D,NYR,Upper Body,IR. Expected to be out until at least Jan 30,2026-11-21
+2094395,Oliver Bjorkstrand,RW,NYR,Upper Body,IR. Expected to be out until at least Jan 30,2026-11-21
+2940989,Joseph Veleno,C,NYR,Lower Body,IR. Expected to be out until at least Dec 27,2026-11-20
+2831871,Igor Shesterkin,G,NYR,Knee,IR. Expected to be out until at least Sep 15,2026-10-11
+28899587,Adam Sykora,LW,NYR,Lower Body,IR. Expected to be out until at least Jan 25,2026-09-28
+2831960,Artem Zub,D,OTT,Personal,Expected to be out until at least Dec 10,2026-12-08
+2147651,Warren Foegele,LW,OTT,Jaw,IR. Expected to be out until at least Jan 18,2026-12-07
+26798940,William Eklund,LW,OTT,Ankle,IR. Expected to be out until at least Dec 27,2026-12-02
+50001155,Porter Martone,RW,PHI,Illness,Day-to-Day,2026-12-08
+2271620,Dan Vladar,G,PHI,Lower Body,IR. Expected to be out until at least Jan 3,2026-12-07
+28902928,Nikita Grebenkin,RW,PHI,Back,IR. Expected to be out until at least Feb 13,2026-10-10
+26603168,Egor Chinakhov,RW,PIT,Undisclosed,IR. Expected to be out until at least Dec 12,2026-12-08
+3140864,Nicholas Robertson,LW,PIT,Lower Body,IR. Expected to be out until at least Dec 12,2026-12-08
+28978638,Elmer Soderblom,LW,PIT,Upper Body,IR. Expected to be out until at least Dec 12,2026-12-08
+2094574,Ryan Graves,D,PIT,Knee,IR. Expected to be out until at least Jan 1,2026-11-28
+2921244,Mason Marchment,LW,SJS,Lower Body,Expected to be out until at least Dec 9,2026-12-08
+29406961,Igor Chernyshov,LW,SJS,Upper Body,IR. Expected to be out until at least Dec 29,2026-12-08
+26802550,Mackie Samoskevich,RW,SEA,Upper Body,Day-to-Day,2026-12-08
+1899099,Philipp Grubauer,G,SEA,Upper Body,IR. Expected to be out until at least Dec 20,2026-12-06
+29404920,Berkly Catton,C,SEA,Knee,IR. Expected to be out until at least May 1,2026-12-02
+2198317,Jared McCann,LW,SEA,Lower Body,IR. Expected to be out until at least Jan 2,2026-10-25
+2245477,Dillon Dube,C,STL,Neck,IR. Expected to be out until at least Jan 2,2026-12-07
+2987952,Tyler Tucker,D,STL,Knee,IR. Expected to be out until at least Dec 27,2026-12-07
+1960399,Torey Krug,D,STL,Ankle,IR. Expected to be out until at least Jul 1,2026-10-12
+2269433,Anthony Cirelli,C,TBL,Lower Body,Day-to-Day,2026-12-08
+2094594,Nikita Kucherov,RW,TBL,Upper Body,Day-to-Day,2026-12-08
+29405012,Sam O'Reilly,RW,TBL,Lower Body,Day-to-Day,2026-12-08
+2879806,Brandon Hagel,LW,TBL,Lower Body,IR. Expected to be out until at least Dec 10,2026-12-07
+2178853,Erik Cernak,D,TBL,Illness,IR. Expected to be out until at least Dec 10,2026-12-07
+26802514,Emil Martinsen Lilleberg,D,TBL,Lower Body,IR. Expected to be out until at least Jan 26,2026-12-07
+26799012,Pontus Holmberg,RW,TBL,Lower Body,IR. Expected to be out until at least Dec 26,2026-11-27
+28895748,Conor Geekie,C,TBL,Shoulder,IR. Expected to be out until at least Mar 30,2026-11-24
+50054747,Gavin McKenna,LW,TOR,Upper Body,IR. Expected to be out until at least Dec 12,2026-12-08
+1765197,Oliver Ekman-Larsson,D,TOR,Upper Body,Day-to-Day,2026-12-08
+29098351,Cole McWard,D,TOR,Lower Body,IR. Expected to be out until at least Dec 9,2026-12-08
+28968763,Marshall Rifai,D,TOR,Lower Body,IR. Expected to be out until at least Dec 29,2026-12-08
+1771089,Christopher Tanev,D,TOR,Lower Body,IR. Expected to be out until at least Jan 9,2026-11-30
+2233024,Miles Wood,LW,TOR,Undisclosed,IR. Expected to be out until at least Dec 30,2026-11-30
+2076018,Max Domi,C,TOR,Back,IR. Expected to be out until at least Apr 10,2026-11-24
+3107125,Elvis Merzlikins,G,TOR,Shoulder,IR. Expected to be out until at least Apr 3,2026-11-24
+2845690,Kailer Yamamoto,RW,UTA,Undisclosed,Day-to-Day,2026-12-08
+2147516,Nick Schmaltz,C,UTA,Lower Body,IR. Expected to be out until at least Dec 10,2026-12-05
+2094805,Nate Schmidt,D,UTA,Upper Body,IR. Expected to be out until at least Dec 10,2026-12-05
+3140308,John Marino,D,UTA,Upper Body,IR. Expected to be out until at least Dec 10,2026-11-30
+2245515,Mikhail Sergachev,D,UTA,Lower Body,IR. Expected to be out until at least Dec 14,2026-11-30
+2271605,Michael Carcone,LW,UTA,Upper Body,IR. Expected to be out until at least Mar 21,2026-11-25
+28895787,Maveric Lamoureux,D,UTA,Shoulder,IR. Expected to be out until at least Feb 12,2026-09-28
+2198224,Jake DeBrusk,LW,VAN,Upper Body,Day-to-Day,2026-12-08
+2845708,Elias Pettersson,C,VAN,Upper Body,IR. Expected to be out until at least Dec 26,2026-12-07
+29404919,Zeev Buium,D,VAN,Lower Body,IR. Expected to be out until at least Jan 2,2026-12-07
+1771071,Brendan Gallagher,RW,VAN,Lower Body,IR. Expected to be out until at least Dec 16,2026-12-07
+2279395,Guillaume Brisebois,D,VAN,Undisclosed,IR. Expected to be out until at least Dec 26,2026-12-07
+2845320,Filip Chytil,C,VAN,Upper Body,IR. Expected to be out until at least Dec 26,2026-12-03
+2271608,Thatcher Demko,G,VAN,Hip,IR. Expected to be out until at least Dec 21,2026-09-28
+1639463,Alex Pietrangelo,D,VGK,Hip,IR. Expected to be out until at least Jul 1,2026-07-11
+2245473,Jakob Chychrun,D,WSH,Upper Body,IR. Expected to be out until at least Dec 10,2026-12-07
+2245501,Jordan Kyrou,RW,WSH,Upper Body,IR. Expected to be out until at least Dec 10,2026-12-04
+2880256,Alex Iafallo,LW,WPG,Undisclosed,Expected to be out until at least Dec 10,2026-12-08
+2094777,Dylan DeMelo,D,WPG,Lower Body,IR. Expected to be out until at least Dec 26,2026-11-19
+2054009,Nick Bjugstad,C,WPG,Pectoral,IR. Expected to be out until at least Mar 11,2026-10-23
