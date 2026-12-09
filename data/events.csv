@@ -3384,3 +3384,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-09T10:30:57Z,2026-12-09,c5af25b7fc404d42,28968762,Bobby McMann,SEA,closed,off the report since 2026-12-08
 2026-12-09T12:15:46Z,2026-12-09,5ec7a6ec78a178f6,26560471,Kaiden Guhle,MTL,closed,off the report since 2026-12-08
 2026-12-09T13:15:56Z,2026-12-09,b081f3c715626f43,26560459,Hendrix Lapierre,PIT,closed,off the report since 2026-12-08
+2026-12-09T15:45:51Z,2026-12-09,153aeb76fe93fb52,26802557,Fedor Svechkov,COL,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-09T15:45:51Z,2026-12-09,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 12
+2026-12-09T15:45:51Z,2026-12-09,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 12
+2026-12-09T15:45:51Z,2026-12-09,e0b0ad8f801ba230,2879779,Jesper Bratt,NJD,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 15
+2026-12-09T15:45:51Z,2026-12-09,a83b0410a26c962c,2831960,Artem Zub,OTT,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
+2026-12-09T15:45:51Z,2026-12-09,687c3e65e27cfe06,2921244,Mason Marchment,SJS,status_changed,Expected to be out until at least Dec 9 -> Day-to-Day
+2026-12-09T15:45:51Z,2026-12-09,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Expected to be out until at least Dec 10 -> Day-to-Day
