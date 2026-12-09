@@ -3358,3 +3358,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-08T23:16:00Z,2026-12-08,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 11
 2026-12-08T23:16:00Z,2026-12-08,96b012383230843f,28901958,Amadeus Lombardi,NJD,status_changed,Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 12
 2026-12-08T23:16:00Z,2026-12-08,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 12
+2026-12-09T00:15:44Z,2026-12-08,64c8aa322e89eb56,29700946,Tim Washe,ANA,type_changed,Leg -> Hamstring
+2026-12-09T00:15:44Z,2026-12-08,64c8aa322e89eb56,29700946,Tim Washe,ANA,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
+2026-12-09T00:15:44Z,2026-12-08,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 10
+2026-12-09T00:15:44Z,2026-12-08,bb927e910a3d6cf6,50001155,Porter Martone,PHI,opened,Illness - Expected to be out until at least Dec 11
+2026-12-09T00:15:44Z,2026-12-08,078354773d7af478,2880256,Alex Iafallo,WPG,opened,Undisclosed - Expected to be out until at least Dec 10

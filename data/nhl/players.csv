@@ -271,6 +271,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2879989,Jake Walman,EDM,8478013,1996-02-20,D,roster,2026-10-10
 2880064,Logan Thompson,WSH,8480313,1997-02-25,G,roster,2026-10-21
 2880090,Zack MacEwen,TOR,8479772,1996-07-08,R,roster,2026-11-11
+2880256,Alex Iafallo,WPG,8480113,1993-12-21,L,roster,2026-12-08
 2880258,Matt Roy,WSH,8478911,1995-03-01,D,roster,2026-10-04
 28838042,Alex Vlasic,CHI,8481568,2001-06-05,D,roster,2026-10-29
 28851236,Nick Blankenburg,TOR,8483565,1998-05-12,D,roster,2026-10-23
@@ -422,6 +423,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 50001120,Anton Frondell,CHI,8485391,2007-05-07,C,roster,2026-11-21
 50001127,James Hagens,BOS,8485395,2006-11-03,C,roster,2026-11-06
 50001142,Benjamin Kindel,PIT,8485414,2007-04-19,C,roster (nickname),2026-09-24
+50001155,Porter Martone,PHI,8485406,2006-10-26,R,roster,2026-12-08
 50001158,Roger McQueen,ANA,8485400,2006-10-02,C,roster,2026-12-01
 50001174,Jake O'Brien,SEA,8485383,2007-06-16,C,search,2026-09-27
 50001179,Bryce Pickford,MTL,8485218,2006-04-02,D,search,2026-09-29
