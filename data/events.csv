@@ -3396,3 +3396,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-09T16:15:46Z,2026-12-09,f647a3bb4a0802d1,29098351,Cole McWard,TOR,status_changed,IR. Expected to be out until at least Dec 9 -> IR. Expected to be out until at least Dec 12
 2026-12-09T17:01:12Z,2026-12-09,75507175df61d299,2845131,Cody Glass,NJD,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Dec 26
 2026-12-09T17:01:12Z,2026-12-09,013f764c7af21772,2197870,Evan Rodrigues,NJD,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-09T17:45:52Z,2026-12-09,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-09T17:45:52Z,2026-12-09,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 12
+2026-12-09T17:45:52Z,2026-12-09,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
