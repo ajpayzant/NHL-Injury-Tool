@@ -3404,3 +3404,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-09T23:16:01Z,2026-12-09,cd56068a174ac6c9,2000667,Mike Matheson,MTL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 10
 2026-12-10T01:00:57Z,2026-12-09,33ed44db4dab2eaa,2147475,David Pastrnak,BOS,type_changed,Undisclosed -> Lower Body
 2026-12-10T01:00:57Z,2026-12-09,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-10T04:15:56Z,2026-12-09,28730482b20e13e5,2245517,Logan Stanley,NYI,closed,off the report since 2026-12-09
