@@ -3409,3 +3409,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T14:45:57Z,2026-12-10,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 11
 2026-12-10T15:00:50Z,2026-12-10,687c3e65e27cfe06,2921244,Mason Marchment,SJS,closed,off the report since 2026-12-09
 2026-12-10T15:00:50Z,2026-12-10,67f9a01303a7ba91,2094805,Nate Schmidt,UTA,closed,off the report since 2026-12-09
+2026-12-10T16:31:01Z,2026-12-10,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 12
+2026-12-10T16:31:01Z,2026-12-10,2664ad8f11ad2a47,2271613,Matt Grzelcyk,BUF,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 20
+2026-12-10T16:31:01Z,2026-12-10,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 15 -> Expected to be out until at least Dec 12
+2026-12-10T16:31:01Z,2026-12-10,7a3069d196745e62,1628807,Lars Eller,FLA,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-10T16:31:01Z,2026-12-10,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-10T16:31:01Z,2026-12-10,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 12
+2026-12-10T16:31:01Z,2026-12-10,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 15
