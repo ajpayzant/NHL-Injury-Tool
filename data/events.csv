@@ -3422,3 +3422,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T17:15:51Z,2026-12-10,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 11 -> Expected to be out until at least Dec 15
 2026-12-10T17:15:51Z,2026-12-10,078354773d7af478,2880256,Alex Iafallo,WPG,type_changed,Undisclosed -> Lower Body
 2026-12-10T17:15:51Z,2026-12-10,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-10T18:15:57Z,2026-12-10,0f0162a2910dea47,2921613,Will Borgen,BOS,opened,Illness - Expected to be out until at least Dec 12
+2026-12-10T18:15:57Z,2026-12-10,b91f95fcf3fda34c,2921230,Tanner Jeannot,BOS,opened,Illness - Expected to be out until at least Dec 12
+2026-12-10T18:15:57Z,2026-12-10,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 10
+2026-12-10T18:15:57Z,2026-12-10,60fbec413d2ed2ce,26802550,Mackie Samoskevich,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 22
