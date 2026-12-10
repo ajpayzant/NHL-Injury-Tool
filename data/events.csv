@@ -3430,3 +3430,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T18:30:45Z,2026-12-10,ab6af1c64a1724ae,2845695,Eeli Tolvanen,NYR,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Apr 1
 2026-12-10T18:30:45Z,2026-12-10,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
 2026-12-10T19:30:53Z,2026-12-10,4c526df05f7e9426,26799102,Zack Bolduc,MTL,status_changed,Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 14
+2026-12-10T20:31:01Z,2026-12-10,a6e93c889e9f34ad,2921773,Troy Terry,ANA,opened,Lower Body - Expected to be out until at least Dec 27
+2026-12-10T20:31:01Z,2026-12-10,56cbe18c52098f28,1771013,Scott Wedgewood,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
+2026-12-10T20:31:01Z,2026-12-10,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 26
