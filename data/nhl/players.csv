@@ -63,6 +63,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2036205,Mikael Granlund,ANA,8475798,1992-02-26,C,roster,2026-10-18
 2038918,Jake McCabe,TOR,8476931,1993-10-12,D,roster,2026-10-21
 2039464,Frederik Andersen,EDM,8475883,1989-10-02,G,roster,2026-09-24
+2040002,Jonas Brodin,MIN,8476463,1993-07-12,D,roster,2026-12-10
 2054009,Nick Bjugstad,NJD,8475760,1992-07-17,C,roster,2026-09-24
 2076014,Aleksander Barkov,FLA,8477493,1995-09-02,C,roster,2026-10-02
 2076015,Andre Burakovsky,OTT,8477444,1995-02-09,L,roster,2026-09-28
@@ -336,6 +337,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 29167273,Matvei Michkov,PHI,8484387,2004-12-09,R,roster,2026-11-27
 29167287,Quentin Musty,SJS,8484200,2005-07-06,L,search,2026-09-29
 29167308,Gabe Perreault,NYR,8484210,2005-05-07,R,roster,2026-11-26
+29167320,David Reinbacher,MTL,8484220,2004-10-25,D,roster,2026-12-10
 29167322,Calum Ritchie,NYI,8484221,2005-01-21,C,roster,2026-10-18
 29167365,Tom Willander,VAN,8484240,2005-02-09,D,roster,2026-11-04
 29167369,Florian Xhekaj,MTL,8484403,2004-06-27,L,roster,2026-10-10

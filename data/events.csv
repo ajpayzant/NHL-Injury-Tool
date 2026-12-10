@@ -3416,3 +3416,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T16:31:01Z,2026-12-10,4da6881258e78c9c,29405012,Sam O'Reilly,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
 2026-12-10T16:31:01Z,2026-12-10,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 12
 2026-12-10T16:31:01Z,2026-12-10,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 10 -> IR. Expected to be out until at least Dec 15
+2026-12-10T17:15:51Z,2026-12-10,4e03fcba0d21c13b,2845705,Josh Norris,BUF,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-10T17:15:51Z,2026-12-10,b9f6bda1eaabc3fa,2040002,Jonas Brodin,MIN,opened,Lower Body - Expected to be out until at least Dec 12
+2026-12-10T17:15:51Z,2026-12-10,b3b4f97cc313dbb4,29167320,David Reinbacher,MTL,opened,Illness - Expected to be out until at least Dec 12
+2026-12-10T17:15:51Z,2026-12-10,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 11 -> Expected to be out until at least Dec 15
+2026-12-10T17:15:51Z,2026-12-10,078354773d7af478,2880256,Alex Iafallo,WPG,type_changed,Undisclosed -> Lower Body
+2026-12-10T17:15:51Z,2026-12-10,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
