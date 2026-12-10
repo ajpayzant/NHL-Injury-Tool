@@ -3426,3 +3426,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T18:15:57Z,2026-12-10,b91f95fcf3fda34c,2921230,Tanner Jeannot,BOS,opened,Illness - Expected to be out until at least Dec 12
 2026-12-10T18:15:57Z,2026-12-10,f1ec3551d60d4060,26799243,Tyson Kozak,BUF,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 10
 2026-12-10T18:15:57Z,2026-12-10,60fbec413d2ed2ce,26802550,Mackie Samoskevich,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 22
+2026-12-10T18:30:45Z,2026-12-10,013f764c7af21772,2197870,Evan Rodrigues,NJD,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-10T18:30:45Z,2026-12-10,ab6af1c64a1724ae,2845695,Eeli Tolvanen,NYR,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Apr 1
+2026-12-10T18:30:45Z,2026-12-10,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
