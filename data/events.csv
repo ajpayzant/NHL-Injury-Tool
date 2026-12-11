@@ -3460,3 +3460,15 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T12:45:54Z,2026-12-11,82e168ef90f561e6,3140308,John Marino,UTA,closed,off the report since 2026-12-10
 2026-12-11T14:15:52Z,2026-12-11,4cb073f8003fed75,26603173,Mavrik Bourque,NSH,closed,off the report since 2026-12-10
 2026-12-11T14:15:52Z,2026-12-11,bc056ac26b6ec5dd,2845690,Kailer Yamamoto,UTA,closed,off the report since 2026-12-10
+2026-12-11T15:01:06Z,2026-12-11,0f0162a2910dea47,2921613,Will Borgen,BOS,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,b91f95fcf3fda34c,2921230,Tanner Jeannot,BOS,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,4e03fcba0d21c13b,2845705,Josh Norris,BUF,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,48c2fdb790c4321b,2992501,Mathieu Olivier,CBJ,status_changed,IR. Expected to be out until at least Dec 13 -> IR. Expected to be out until at least Dec 22
+2026-12-11T15:01:06Z,2026-12-11,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,7a3069d196745e62,1628807,Lars Eller,FLA,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,b3b4f97cc313dbb4,29167320,David Reinbacher,MTL,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-11T15:01:06Z,2026-12-11,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
