@@ -3474,3 +3474,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T15:01:06Z,2026-12-11,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
 2026-12-11T16:45:53Z,2026-12-11,0faa99f913888d10,2076028,Anthony Mantha,NJD,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 12
 2026-12-11T17:31:01Z,2026-12-11,f3291c15dada7a45,2858553,Alexandre Texier,MTL,opened,Illness - Day-to-Day
+2026-12-11T18:00:57Z,2026-12-11,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,type_changed,Undisclosed -> Upper Body
+2026-12-11T18:00:57Z,2026-12-11,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
