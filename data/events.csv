@@ -3488,3 +3488,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T20:45:41Z,2026-12-11,bb927e910a3d6cf6,50001155,Porter Martone,PHI,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
 2026-12-11T21:45:49Z,2026-12-11,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 12
 2026-12-11T22:15:59Z,2026-12-11,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Day-to-Day -> Expected to be out until at least Dec 13
+2026-12-11T23:15:42Z,2026-12-11,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,IR. Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 30
+2026-12-11T23:15:42Z,2026-12-11,75507175df61d299,2845131,Cody Glass,NJD,status_changed,Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 26
