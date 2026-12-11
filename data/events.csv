@@ -3448,3 +3448,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T04:15:54Z,2026-12-10,4b3bc119a7c6912a,2858569,Mario Ferraro,WPG,opened,Undisclosed - Day-to-Day
 2026-12-11T04:31:00Z,2026-12-10,b9f6bda1eaabc3fa,2040002,Jonas Brodin,MIN,status_changed,Expected to be out until at least Dec 15 -> Expected to be out until at least Dec 12
 2026-12-11T04:31:00Z,2026-12-10,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 12
+2026-12-11T04:45:39Z,2026-12-10,b9f6bda1eaabc3fa,2040002,Jonas Brodin,MIN,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Dec 15
+2026-12-11T04:45:39Z,2026-12-10,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-11T04:45:39Z,2026-12-10,fd1a85114d6009a9,2147479,Adam Pelech,NYI,closed,off the report since 2026-12-10
