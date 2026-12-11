@@ -3440,3 +3440,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T02:01:03Z,2026-12-10,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
 2026-12-11T02:30:59Z,2026-12-10,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,opened,Undisclosed - Day-to-Day
 2026-12-11T03:15:57Z,2026-12-10,a83b0410a26c962c,2831960,Artem Zub,OTT,closed,off the report since 2026-12-10
+2026-12-11T04:15:54Z,2026-12-10,c08cc3ed068be4e0,2094615,Connor Murphy,EDM,opened,Leg - Day-to-Day
+2026-12-11T04:15:54Z,2026-12-10,b9f6bda1eaabc3fa,2040002,Jonas Brodin,MIN,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Dec 15
+2026-12-11T04:15:54Z,2026-12-10,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-11T04:15:54Z,2026-12-10,4201f4f8ca75136f,2845321,Robert Thomas,STL,opened,Lower Body - Day-to-Day
+2026-12-11T04:15:54Z,2026-12-10,8010d75e3f6bf36f,2000661,Tomas Hertl,VGK,opened,Undisclosed - Day-to-Day
+2026-12-11T04:15:54Z,2026-12-10,4b3bc119a7c6912a,2858569,Mario Ferraro,WPG,opened,Undisclosed - Day-to-Day

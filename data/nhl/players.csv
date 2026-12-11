@@ -54,6 +54,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 1966327,Chris Kreider,MTL,8475184,1991-04-30,L,roster,2026-11-13
 2000655,Radek Faksa,DAL,8476889,1994-01-09,C,roster,2026-10-10
 2000659,Zemgus Girgensons,TBL,8476878,1994-01-05,C,roster,2026-10-25
+2000661,Tomas Hertl,VGK,8476881,1993-11-12,C,roster,2026-12-10
 2000662,Mark Jankowski,CAR,8476873,1994-09-13,L,roster,2026-10-18
 2000666,Olli Maatta,MIN,8476874,1994-08-22,D,roster,2026-10-08
 2000667,Mike Matheson,MTL,8476875,1994-02-27,D,roster,2026-10-13
@@ -92,6 +93,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2094574,Ryan Graves,PIT,8477435,1995-05-21,D,roster,2026-09-26
 2094585,Tristan Jarry,EDM,8477465,1995-04-29,G,roster,2026-11-05
 2094594,Nikita Kucherov,TBL,8476453,1993-06-17,R,roster,2026-11-28
+2094615,Connor Murphy,EDM,8476473,1993-03-26,D,roster,2026-12-10
 2094777,Dylan DeMelo,WPG,8476331,1993-05-01,D,roster,2026-11-13
 2094805,Nate Schmidt,UTA,8477220,1991-07-16,D,roster,2026-11-06
 2095289,Daniil Tarasov,DET,8480193,1999-03-27,G,roster,2026-10-22
@@ -250,6 +252,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2845131,Cody Glass,NJD,8479996,1999-04-01,C,roster,2026-12-07
 2845132,Nick Suzuki,MTL,8480018,1999-08-10,C,roster,2026-10-22
 2845320,Filip Chytil,VAN,8480078,1999-09-05,C,roster,2026-09-24
+2845321,Robert Thomas,STL,8480023,1999-07-02,C,roster,2026-12-10
 2845354,Jake Oettinger,DAL,8479979,1998-12-18,G,roster,2026-09-24
 2845355,Ryan Poehling,ANA,8480068,1999-01-03,C,roster,2026-10-11
 2845684,Casey Mittelstadt,BOS,8479999,1998-11-22,C,roster,2026-12-01
@@ -263,6 +266,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2858553,Alexandre Texier,MTL,8480074,1999-09-13,L,roster,2026-11-17
 2858557,Eetu Luostarinen,FLA,8480185,1998-09-02,C,roster,2026-10-10
 2858568,Conor Timmins,BUF,8479982,1998-09-18,D,roster,2026-09-28
+2858569,Mario Ferraro,WPG,8479983,1998-09-17,D,roster,2026-12-10
 2858572,Jonah Gadjovich,FLA,8479981,1998-10-12,L,roster,2026-09-24
 2879654,Alex Barre-Boulet,SJS,8479718,1997-05-21,C,roster,2026-10-01
 2879664,MacKenzie Entwistle,FLA,8480025,1999-07-14,R,search,2026-09-29
