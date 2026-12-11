@@ -3446,3 +3446,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T04:15:54Z,2026-12-10,4201f4f8ca75136f,2845321,Robert Thomas,STL,opened,Lower Body - Day-to-Day
 2026-12-11T04:15:54Z,2026-12-10,8010d75e3f6bf36f,2000661,Tomas Hertl,VGK,opened,Undisclosed - Day-to-Day
 2026-12-11T04:15:54Z,2026-12-10,4b3bc119a7c6912a,2858569,Mario Ferraro,WPG,opened,Undisclosed - Day-to-Day
+2026-12-11T04:31:00Z,2026-12-10,b9f6bda1eaabc3fa,2040002,Jonas Brodin,MIN,status_changed,Expected to be out until at least Dec 15 -> Expected to be out until at least Dec 12
+2026-12-11T04:31:00Z,2026-12-10,28d901323e509682,2000666,Olli Maatta,MIN,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 12
