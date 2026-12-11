@@ -3434,3 +3434,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-10T20:31:01Z,2026-12-10,56cbe18c52098f28,1771013,Scott Wedgewood,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
 2026-12-10T20:31:01Z,2026-12-10,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 26
 2026-12-10T23:16:01Z,2026-12-10,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,type_changed,Undisclosed -> Lower Body
+2026-12-11T00:45:38Z,2026-12-10,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
