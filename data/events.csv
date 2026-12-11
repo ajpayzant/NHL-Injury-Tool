@@ -3476,3 +3476,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T17:31:01Z,2026-12-11,f3291c15dada7a45,2858553,Alexandre Texier,MTL,opened,Illness - Day-to-Day
 2026-12-11T18:00:57Z,2026-12-11,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,type_changed,Undisclosed -> Upper Body
 2026-12-11T18:00:57Z,2026-12-11,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
+2026-12-11T18:30:50Z,2026-12-11,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
+2026-12-11T18:30:50Z,2026-12-11,013f764c7af21772,2197870,Evan Rodrigues,NJD,type_changed,Illness -> Undisclosed
+2026-12-11T18:30:50Z,2026-12-11,013f764c7af21772,2197870,Evan Rodrigues,NJD,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-11T18:30:50Z,2026-12-11,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 13
+2026-12-11T18:30:50Z,2026-12-11,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 12
+2026-12-11T18:30:50Z,2026-12-11,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 13
