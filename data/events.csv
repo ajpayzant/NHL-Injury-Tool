@@ -3528,3 +3528,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T15:45:52Z,2026-12-12,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Dec 13
 2026-12-12T15:45:52Z,2026-12-12,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-11
 2026-12-12T15:45:52Z,2026-12-12,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-11
+2026-12-12T16:45:54Z,2026-12-12,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 18
+2026-12-12T16:45:54Z,2026-12-12,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 12
+2026-12-12T16:45:54Z,2026-12-12,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 14
