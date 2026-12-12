@@ -3508,3 +3508,23 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T14:30:43Z,2026-12-12,9edb31f502dcddeb,2987952,Tyler Tucker,STL,closed,off the report since 2026-12-11
 2026-12-12T14:30:43Z,2026-12-12,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,closed,off the report since 2026-12-11
 2026-12-12T14:30:43Z,2026-12-12,620048a7bd273eb4,1282170,Logan Couture,SJS,closed,off the report since 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,6d9e63b76794ce6b,2076043,Nikita Zadorov,BOS,type_changed,Upper Body -> Forearm
+2026-12-12T15:45:52Z,2026-12-12,6d9e63b76794ce6b,2076043,Nikita Zadorov,BOS,status_changed,Day-to-Day -> Expected to be out until at least Feb 13
+2026-12-12T15:45:52Z,2026-12-12,2b99e71e9075a7a3,2147336,Nikolaj Ehlers,CAR,status_changed,Expected to be out until at least Dec 13 -> Day-to-Day
+2026-12-12T15:45:52Z,2026-12-12,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 18
+2026-12-12T15:45:52Z,2026-12-12,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-12T15:45:52Z,2026-12-12,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-12T15:45:52Z,2026-12-12,ff26c20b429a2ec9,1770929,Zach Hyman,EDM,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 27
+2026-12-12T15:45:52Z,2026-12-12,f7a7254d9b7c1764,2858572,Jonah Gadjovich,FLA,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Jan 24
+2026-12-12T15:45:52Z,2026-12-12,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-12T15:45:52Z,2026-12-12,1e9ca5f7da640169,26536165,Quinton Byfield,LAK,status_changed,Expected to be out until at least Dec 12 -> Day-to-Day
+2026-12-12T15:45:52Z,2026-12-12,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,bb927e910a3d6cf6,50001155,Porter Martone,PHI,status_changed,Expected to be out until at least Dec 14 -> Day-to-Day
+2026-12-12T15:45:52Z,2026-12-12,61a51b5deef74ccb,2879747,Kyle Keyser,SJS,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,c7db43d44a79272c,29167287,Quentin Musty,SJS,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,9edb31f502dcddeb,2987952,Tyler Tucker,STL,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 12 -> Expected to be out until at least Dec 13
+2026-12-12T15:45:52Z,2026-12-12,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-11
+2026-12-12T15:45:52Z,2026-12-12,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-11
