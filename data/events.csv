@@ -3491,3 +3491,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-11T23:15:42Z,2026-12-11,638c364ada25fcfa,2147652,Brett Pesce,NJD,status_changed,IR. Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 30
 2026-12-11T23:15:42Z,2026-12-11,75507175df61d299,2845131,Cody Glass,NJD,status_changed,Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 26
 2026-12-12T03:30:50Z,2026-12-11,1e9ca5f7da640169,26536165,Quinton Byfield,LAK,opened,Undisclosed - Expected to be out until at least Dec 12
+2026-12-12T04:45:56Z,2026-12-11,92ef833583d8e9bf,2094547,William Carrier,CAR,closed,off the report since 2026-12-11
+2026-12-12T04:45:56Z,2026-12-11,f647a3bb4a0802d1,29098351,Cole McWard,TOR,closed,off the report since 2026-12-11
