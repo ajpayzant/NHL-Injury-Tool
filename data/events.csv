@@ -3534,3 +3534,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T17:45:49Z,2026-12-12,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 18
 2026-12-12T17:45:49Z,2026-12-12,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
 2026-12-12T17:45:49Z,2026-12-12,7a3069d196745e62,1628807,Lars Eller,FLA,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
+2026-12-12T19:45:44Z,2026-12-12,d1ac0e36851564d4,2076027,Nathan MacKinnon,COL,status_changed,IR. Expected to be out until at least Feb 13 -> IR. Expected to be out until at least Dec 31
+2026-12-12T19:45:44Z,2026-12-12,c6cac65b452ca6a5,2832106,Kirill Kaprizov,MIN,opened,Lower Body - IR. Expected to be out until at least Dec 18
+2026-12-12T19:45:44Z,2026-12-12,4201f4f8ca75136f,2845321,Robert Thomas,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 13
+2026-12-12T19:45:44Z,2026-12-12,1d993f800bd9c278,2845708,Elias Pettersson,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 12
