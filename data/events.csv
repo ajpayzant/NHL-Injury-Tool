@@ -3549,3 +3549,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T22:00:58Z,2026-12-12,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 14
 2026-12-12T22:00:58Z,2026-12-12,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 15
 2026-12-12T22:00:58Z,2026-12-12,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-12T22:45:45Z,2026-12-12,6d9e63b76794ce6b,2076043,Nikita Zadorov,BOS,status_changed,Expected to be out until at least Feb 13 -> IR. Expected to be out until at least Feb 13
