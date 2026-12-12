@@ -3531,3 +3531,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T16:45:54Z,2026-12-12,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 18
 2026-12-12T16:45:54Z,2026-12-12,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 12
 2026-12-12T16:45:54Z,2026-12-12,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 14
+2026-12-12T17:45:49Z,2026-12-12,8850980b2f487daa,28895754,Kevin Korchinski,CHI,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 18
+2026-12-12T17:45:49Z,2026-12-12,6fad199ecbda39b1,2147165,Garnet Hathaway,FLA,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
+2026-12-12T17:45:49Z,2026-12-12,7a3069d196745e62,1628807,Lars Eller,FLA,status_changed,Day-to-Day -> Expected to be out until at least Dec 14
