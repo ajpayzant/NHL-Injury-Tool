@@ -3538,3 +3538,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T19:45:44Z,2026-12-12,c6cac65b452ca6a5,2832106,Kirill Kaprizov,MIN,opened,Lower Body - IR. Expected to be out until at least Dec 18
 2026-12-12T19:45:44Z,2026-12-12,4201f4f8ca75136f,2845321,Robert Thomas,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 13
 2026-12-12T19:45:44Z,2026-12-12,1d993f800bd9c278,2845708,Elias Pettersson,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 12
+2026-12-12T20:45:44Z,2026-12-12,5edca1a4703a2ac1,28895775,Noah Ostlund,BUF,type_changed,Undisclosed -> Lower Body
+2026-12-12T20:45:44Z,2026-12-12,c6cac65b452ca6a5,2832106,Kirill Kaprizov,MIN,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 19
+2026-12-12T20:45:44Z,2026-12-12,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-12T20:45:44Z,2026-12-12,3802f71216997c70,28978638,Elmer Soderblom,PIT,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
+2026-12-12T20:45:44Z,2026-12-12,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,type_changed,Lower Body -> Upper Body
+2026-12-12T20:45:44Z,2026-12-12,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-12T20:45:44Z,2026-12-12,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
