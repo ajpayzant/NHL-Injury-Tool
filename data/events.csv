@@ -3545,3 +3545,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-12T20:45:44Z,2026-12-12,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,type_changed,Lower Body -> Upper Body
 2026-12-12T20:45:44Z,2026-12-12,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
 2026-12-12T20:45:44Z,2026-12-12,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-12T22:00:58Z,2026-12-12,8389369b5cf66a42,2198229,Yakov Trenin,MIN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Feb 20
+2026-12-12T22:00:58Z,2026-12-12,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 14
+2026-12-12T22:00:58Z,2026-12-12,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 15
+2026-12-12T22:00:58Z,2026-12-12,05771ebd826ea2ad,2245501,Jordan Kyrou,WSH,status_changed,IR. Expected to be out until at least Dec 12 -> IR. Expected to be out until at least Dec 15
