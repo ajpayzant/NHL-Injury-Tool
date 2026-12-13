@@ -3590,3 +3590,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-13T15:01:03Z,2026-12-13,078354773d7af478,2880256,Alex Iafallo,WPG,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
 2026-12-13T15:01:03Z,2026-12-13,56cbe18c52098f28,1771013,Scott Wedgewood,COL,closed,off the report since 2026-12-12
 2026-12-13T16:01:00Z,2026-12-13,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Dec 15 -> Expected to be out until at least Dec 18
+2026-12-13T17:15:59Z,2026-12-13,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 15
