@@ -3562,3 +3562,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-13T04:00:42Z,2026-12-12,21986b6239f55dc3,2245489,Brett Howden,VGK,opened,Arm - Day-to-Day
 2026-12-13T05:00:58Z,2026-12-13,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,status_changed,Day-to-Day -> Expected to be out until at least Dec 19
 2026-12-13T05:00:58Z,2026-12-13,4c526df05f7e9426,26799102,Zack Bolduc,MTL,closed,off the report since 2026-12-12
+2026-12-13T05:45:53Z,2026-12-13,b91f95fcf3fda34c,2921230,Tanner Jeannot,BOS,closed,off the report since 2026-12-12
+2026-12-13T05:45:53Z,2026-12-13,0f0162a2910dea47,2921613,Will Borgen,BOS,closed,off the report since 2026-12-12
