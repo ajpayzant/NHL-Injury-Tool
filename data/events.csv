@@ -3553,3 +3553,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-13T00:00:59Z,2026-12-12,917e9057504bb175,1899095,John Gibson,DET,opened,Undisclosed - Expected to be out until at least Dec 15
 2026-12-13T01:00:53Z,2026-12-12,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 13 -> IR. Expected to be out until at least Dec 15
 2026-12-13T01:00:53Z,2026-12-12,348577c378ea9d90,1765197,Oliver Ekman-Larsson,TOR,status_changed,Day-to-Day -> Expected to be out until at least Dec 13
+2026-12-13T02:00:49Z,2026-12-12,1e9ca5f7da640169,26536165,Quinton Byfield,LAK,status_changed,Day-to-Day -> Expected to be out until at least Dec 15
+2026-12-13T02:00:49Z,2026-12-12,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Expected to be out until at least Dec 13 -> Expected to be out until at least Dec 15
+2026-12-13T02:00:49Z,2026-12-12,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 13 -> Expected to be out until at least Dec 15
