@@ -3564,3 +3564,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-13T05:00:58Z,2026-12-13,4c526df05f7e9426,26799102,Zack Bolduc,MTL,closed,off the report since 2026-12-12
 2026-12-13T05:45:53Z,2026-12-13,b91f95fcf3fda34c,2921230,Tanner Jeannot,BOS,closed,off the report since 2026-12-12
 2026-12-13T05:45:53Z,2026-12-13,0f0162a2910dea47,2921613,Will Borgen,BOS,closed,off the report since 2026-12-12
+2026-12-13T06:00:56Z,2026-12-13,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 20
+2026-12-13T06:00:56Z,2026-12-13,1e9ca5f7da640169,26536165,Quinton Byfield,LAK,type_changed,Undisclosed -> Lower Body
