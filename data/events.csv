@@ -3558,3 +3558,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-13T02:00:49Z,2026-12-12,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 13 -> Expected to be out until at least Dec 15
 2026-12-13T03:00:57Z,2026-12-12,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,opened,Lower Body - Day-to-Day
 2026-12-13T03:00:57Z,2026-12-12,eadb715b082ad11b,2245520,Matthew Tkachuk,FLA,opened,Upper Body - Day-to-Day
+2026-12-13T04:00:42Z,2026-12-12,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Dec 18
+2026-12-13T04:00:42Z,2026-12-12,21986b6239f55dc3,2245489,Brett Howden,VGK,opened,Arm - Day-to-Day
