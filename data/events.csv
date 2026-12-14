@@ -3623,3 +3623,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-14T16:01:04Z,2026-12-14,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 26
 2026-12-14T16:01:04Z,2026-12-14,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 19
 2026-12-14T16:01:04Z,2026-12-14,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-13
+2026-12-14T18:01:02Z,2026-12-14,eadb715b082ad11b,2245520,Matthew Tkachuk,FLA,status_changed,Day-to-Day -> Expected to be out until at least Dec 19
