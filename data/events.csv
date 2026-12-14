@@ -3608,3 +3608,18 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-14T13:16:00Z,2026-12-14,9edb31f502dcddeb,2987952,Tyler Tucker,STL,closed,off the report since 2026-12-13
 2026-12-14T13:16:00Z,2026-12-14,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,closed,off the report since 2026-12-13
 2026-12-14T13:16:00Z,2026-12-14,620048a7bd273eb4,1282170,Logan Couture,SJS,closed,off the report since 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
+2026-12-14T16:01:04Z,2026-12-14,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,e4a8ea75da0a3bbe,2198423,MacKenzie Blackwood,COL,status_changed,Expected to be out until at least Dec 14 -> Expected to be out until at least Dec 18
+2026-12-14T16:01:04Z,2026-12-14,7a3069d196745e62,1628807,Lars Eller,FLA,status_changed,Expected to be out until at least Dec 14 -> Day-to-Day
+2026-12-14T16:01:04Z,2026-12-14,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 22
+2026-12-14T16:01:04Z,2026-12-14,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,c7db43d44a79272c,29167287,Quentin Musty,SJS,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,9edb31f502dcddeb,2987952,Tyler Tucker,STL,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
+2026-12-14T16:01:04Z,2026-12-14,737ff6dc2a5fa269,2269433,Anthony Cirelli,TBL,status_changed,Expected to be out until at least Dec 15 -> Day-to-Day
+2026-12-14T16:01:04Z,2026-12-14,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-13
+2026-12-14T16:01:04Z,2026-12-14,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 26
+2026-12-14T16:01:04Z,2026-12-14,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,IR. Expected to be out until at least Dec 14 -> IR. Expected to be out until at least Dec 19
+2026-12-14T16:01:04Z,2026-12-14,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-13
