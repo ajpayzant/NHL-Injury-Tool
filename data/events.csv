@@ -3659,3 +3659,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-15T14:45:43Z,2026-12-15,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-14
 2026-12-15T14:45:43Z,2026-12-15,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-14
 2026-12-15T16:30:59Z,2026-12-15,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 17
+2026-12-15T17:30:50Z,2026-12-15,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 18
+2026-12-15T17:30:50Z,2026-12-15,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 20
+2026-12-15T17:30:50Z,2026-12-15,917e9057504bb175,1899095,John Gibson,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 17
+2026-12-15T17:30:50Z,2026-12-15,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 17
