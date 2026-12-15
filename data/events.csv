@@ -3633,3 +3633,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-14T20:45:50Z,2026-12-14,21986b6239f55dc3,2245489,Brett Howden,VGK,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
 2026-12-14T23:15:47Z,2026-12-14,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 17
 2026-12-15T00:45:55Z,2026-12-14,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 18
+2026-12-15T04:15:42Z,2026-12-14,6ee97af6b6a46764,2179103,Travis Konecny,PHI,closed,off the report since 2026-12-14
