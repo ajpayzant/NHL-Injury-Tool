@@ -3663,3 +3663,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-15T17:30:50Z,2026-12-15,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 20
 2026-12-15T17:30:50Z,2026-12-15,917e9057504bb175,1899095,John Gibson,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 17
 2026-12-15T17:30:50Z,2026-12-15,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 15 -> IR. Expected to be out until at least Dec 17
+2026-12-15T18:31:01Z,2026-12-15,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,type_changed,Undisclosed -> Upper Body
+2026-12-15T18:31:01Z,2026-12-15,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
+2026-12-15T18:31:01Z,2026-12-15,4201f4f8ca75136f,2845321,Robert Thomas,STL,reopened,was marked returned 2026-12-13
+2026-12-15T18:31:01Z,2026-12-15,4201f4f8ca75136f,2845321,Robert Thomas,STL,status_changed,Day-to-Day -> Expected to be out until at least Dec 17
