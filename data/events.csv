@@ -3658,3 +3658,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-15T14:45:43Z,2026-12-15,9edb31f502dcddeb,2987952,Tyler Tucker,STL,reopened,was marked returned 2026-12-14
 2026-12-15T14:45:43Z,2026-12-15,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-14
 2026-12-15T14:45:43Z,2026-12-15,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-14
+2026-12-15T16:30:59Z,2026-12-15,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 17
