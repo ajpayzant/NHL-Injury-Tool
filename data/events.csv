@@ -3692,3 +3692,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-16T15:15:58Z,2026-12-16,9edb31f502dcddeb,2987952,Tyler Tucker,STL,closed,off the report since 2026-12-15
 2026-12-16T15:15:58Z,2026-12-16,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,closed,off the report since 2026-12-15
 2026-12-16T15:15:58Z,2026-12-16,620048a7bd273eb4,1282170,Logan Couture,SJS,closed,off the report since 2026-12-15
+2026-12-16T15:30:52Z,2026-12-16,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Expected to be out until at least Dec 17 -> Day-to-Day
+2026-12-16T15:30:52Z,2026-12-16,917e9057504bb175,1899095,John Gibson,DET,status_changed,Expected to be out until at least Dec 17 -> Day-to-Day
+2026-12-16T15:30:52Z,2026-12-16,eadb715b082ad11b,2245520,Matthew Tkachuk,FLA,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
+2026-12-16T15:30:52Z,2026-12-16,4201f4f8ca75136f,2845321,Robert Thomas,STL,status_changed,Expected to be out until at least Dec 17 -> Day-to-Day
+2026-12-16T15:30:52Z,2026-12-16,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,status_changed,Expected to be out until at least Dec 17 -> Day-to-Day
