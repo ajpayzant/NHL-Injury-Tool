@@ -3675,3 +3675,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-16T00:30:57Z,2026-12-15,ff26c20b429a2ec9,1770929,Zach Hyman,EDM,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 2
 2026-12-16T02:30:42Z,2026-12-15,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,opened,Undisclosed - Day-to-Day
 2026-12-16T02:30:42Z,2026-12-15,21986b6239f55dc3,2245489,Brett Howden,VGK,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Jan 7
+2026-12-16T04:31:02Z,2026-12-15,79a82f82d265e157,1897686,Jonathan Huberdeau,CGY,type_changed,Undisclosed -> Upper Body
+2026-12-16T04:31:02Z,2026-12-15,79a82f82d265e157,1897686,Jonathan Huberdeau,CGY,status_changed,IR. Expected to be out until at least Dec 15 -> Day-to-Day
