@@ -3723,3 +3723,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-17T15:01:05Z,2026-12-17,5ddc52d6c4cb3793,29167365,Tom Willander,VAN,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
 2026-12-17T15:01:05Z,2026-12-17,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
 2026-12-17T16:01:09Z,2026-12-17,33ed44db4dab2eaa,2147475,David Pastrnak,BOS,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 17
+2026-12-17T17:00:59Z,2026-12-17,c15f904538969e54,3111074,Blake Lizotte,PIT,opened,Undisclosed - Expected to be out until at least Dec 18
+2026-12-17T17:00:59Z,2026-12-17,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 19
+2026-12-17T17:00:59Z,2026-12-17,fcf2bdf2511244e9,1897689,Boone Jenner,WSH,opened,Upper Body - Expected to be out until at least Dec 28
