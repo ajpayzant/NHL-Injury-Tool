@@ -3732,3 +3732,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-17T18:45:51Z,2026-12-17,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 17
 2026-12-17T18:45:51Z,2026-12-17,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 19
 2026-12-17T20:01:02Z,2026-12-17,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,status_changed,Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 1
+2026-12-17T21:15:55Z,2026-12-17,2e4f057014900cc6,2245481,Trent Frederic,EDM,status_changed,Expected to be out until at least Dec 19 -> IR. Expected to be out until at least Dec 27
+2026-12-17T21:15:55Z,2026-12-17,5068b20138bb4bfe,2198317,Jared McCann,SEA,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Dec 17
