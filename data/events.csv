@@ -3712,3 +3712,13 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-17T06:15:57Z,2026-12-17,49f057c06ae5443c,26802510,Jeff Malott,ANA,opened,Lower Body - Day-to-Day
 2026-12-17T07:15:46Z,2026-12-17,5ddc52d6c4cb3793,29167365,Tom Willander,VAN,type_changed,Undisclosed -> Lower Body
 2026-12-17T12:45:56Z,2026-12-17,bb927e910a3d6cf6,50001155,Porter Martone,PHI,closed,off the report since 2026-12-16
+2026-12-17T15:01:05Z,2026-12-17,33ed44db4dab2eaa,2147475,David Pastrnak,BOS,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 20
+2026-12-17T15:01:05Z,2026-12-17,e4a8ea75da0a3bbe,2198423,MacKenzie Blackwood,COL,status_changed,Expected to be out until at least Dec 18 -> Expected to be out until at least Dec 27
+2026-12-17T15:01:05Z,2026-12-17,d6f1a05aae96aefd,2845124,Michael Rasmussen,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 20
+2026-12-17T15:01:05Z,2026-12-17,c6b25c36a74051f2,3116690,Filip Hallander,EDM,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 28
+2026-12-17T15:01:05Z,2026-12-17,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
+2026-12-17T15:01:05Z,2026-12-17,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 22
+2026-12-17T15:01:05Z,2026-12-17,9a61eaf1807503a5,2094574,Ryan Graves,PIT,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 31
+2026-12-17T15:01:05Z,2026-12-17,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 20
+2026-12-17T15:01:05Z,2026-12-17,5ddc52d6c4cb3793,29167365,Tom Willander,VAN,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
+2026-12-17T15:01:05Z,2026-12-17,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
