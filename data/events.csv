@@ -3727,3 +3727,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-17T17:00:59Z,2026-12-17,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 19
 2026-12-17T17:00:59Z,2026-12-17,fcf2bdf2511244e9,1897689,Boone Jenner,WSH,opened,Upper Body - Expected to be out until at least Dec 28
 2026-12-17T17:45:45Z,2026-12-17,b43f7ec7be3c50fb,1966327,Chris Kreider,MTL,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Dec 22
+2026-12-17T18:45:51Z,2026-12-17,2e4f057014900cc6,2245481,Trent Frederic,EDM,status_changed,Day-to-Day -> Expected to be out until at least Dec 19
+2026-12-17T18:45:51Z,2026-12-17,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
+2026-12-17T18:45:51Z,2026-12-17,0f4422b334930624,2245515,Mikhail Sergachev,UTA,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 17
+2026-12-17T18:45:51Z,2026-12-17,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 19
