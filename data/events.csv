@@ -3737,3 +3737,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-17T22:31:14Z,2026-12-17,49f057c06ae5443c,26802510,Jeff Malott,ANA,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 27
 2026-12-18T00:45:56Z,2026-12-17,917e9057504bb175,1899095,John Gibson,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 18
 2026-12-18T00:45:56Z,2026-12-17,5068b20138bb4bfe,2198317,Jared McCann,SEA,status_changed,IR. Expected to be out until at least Dec 17 -> IR. Expected to be out until at least Dec 18
+2026-12-18T02:31:03Z,2026-12-17,f0d595a250cbda23,29167184,Nate Danielson,DET,opened,Upper Body - Day-to-Day
