@@ -3755,3 +3755,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-18T14:31:03Z,2026-12-18,917e9057504bb175,1899095,John Gibson,DET,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
 2026-12-18T14:31:03Z,2026-12-18,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
 2026-12-18T14:31:03Z,2026-12-18,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
+2026-12-18T15:30:49Z,2026-12-18,ec98bf6d9cecf4ee,26798940,William Eklund,OTT,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 2
+2026-12-18T15:30:49Z,2026-12-18,3802f71216997c70,28978638,Elmer Soderblom,PIT,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 22
+2026-12-18T15:30:49Z,2026-12-18,5068b20138bb4bfe,2198317,Jared McCann,SEA,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Jan 3
