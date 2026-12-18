@@ -3780,3 +3780,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-18T18:31:08Z,2026-12-18,73197c9aa0a99e0f,2245507,Charlie McAvoy,BOS,opened,Undisclosed - Day-to-Day
 2026-12-18T18:31:08Z,2026-12-18,cc577620d42c7ec6,2921613,Will Borgen,BOS,opened,Undisclosed - Expected to be out until at least Dec 20
 2026-12-18T18:31:08Z,2026-12-18,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 19 -> IR. Expected to be out until at least Dec 26
+2026-12-18T19:31:14Z,2026-12-18,e4a8ea75da0a3bbe,2198423,MacKenzie Blackwood,COL,status_changed,Expected to be out until at least Dec 27 -> Expected to be out until at least Jan 2
+2026-12-18T19:31:14Z,2026-12-18,ba675cbbfb6606f7,1707422,Darcy Kuemper,LAK,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 26
+2026-12-18T19:31:14Z,2026-12-18,ab7fcafef403387e,1899132,Rickard Rakell,PIT,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 29
+2026-12-18T19:31:14Z,2026-12-18,c15f904538969e54,3111074,Blake Lizotte,PIT,type_changed,Undisclosed -> Lower Body
+2026-12-18T19:31:14Z,2026-12-18,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 29
