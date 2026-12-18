@@ -3749,3 +3749,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-18T13:00:51Z,2026-12-18,4201f4f8ca75136f,2845321,Robert Thomas,STL,closed,off the report since 2026-12-17
 2026-12-18T13:00:51Z,2026-12-18,1e597c1a490d051b,2094594,Nikita Kucherov,TBL,closed,off the report since 2026-12-17
 2026-12-18T13:30:43Z,2026-12-18,0f4422b334930624,2245515,Mikhail Sergachev,UTA,closed,off the report since 2026-12-17
+2026-12-18T14:31:03Z,2026-12-18,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 20
+2026-12-18T14:31:03Z,2026-12-18,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 18 -> IR. Expected to be out until at least Dec 20
+2026-12-18T14:31:03Z,2026-12-18,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
+2026-12-18T14:31:03Z,2026-12-18,917e9057504bb175,1899095,John Gibson,DET,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
+2026-12-18T14:31:03Z,2026-12-18,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,Expected to be out until at least Dec 18 -> Day-to-Day
+2026-12-18T14:31:03Z,2026-12-18,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,status_changed,Expected to be out until at least Dec 19 -> Day-to-Day
