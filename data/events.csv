@@ -3774,3 +3774,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-18T16:46:01Z,2026-12-18,9edb31f502dcddeb,2987952,Tyler Tucker,STL,reopened,was marked returned 2026-12-17
 2026-12-18T16:46:01Z,2026-12-18,7f4cb5291ee66844,29373582,Cade Webber,TOR,reopened,was marked returned 2026-12-17
 2026-12-18T16:46:01Z,2026-12-18,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-17
+2026-12-18T17:30:59Z,2026-12-18,5068b20138bb4bfe,2198317,Jared McCann,SEA,status_changed,IR. Expected to be out until at least Jan 3 -> IR. Expected to be out until at least Dec 18
+2026-12-18T17:30:59Z,2026-12-18,fcf2bdf2511244e9,1897689,Boone Jenner,WSH,type_changed,Upper Body -> Finger
+2026-12-18T17:30:59Z,2026-12-18,fcf2bdf2511244e9,1897689,Boone Jenner,WSH,status_changed,Expected to be out until at least Dec 28 -> Expected to be out until at least Jan 12
