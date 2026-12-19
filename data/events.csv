@@ -3813,3 +3813,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-19T17:30:52Z,2026-12-19,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
 2026-12-19T17:30:52Z,2026-12-19,05f9945109df4b52,2147340,Yanni Gourde,TBL,opened,Undisclosed - Expected to be out until at least Dec 20
 2026-12-19T17:30:52Z,2026-12-19,64534d633d9c316b,1771089,Christopher Tanev,TOR,status_changed,IR. Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Dec 26
+2026-12-19T18:30:53Z,2026-12-19,89adcc02fb96dc7b,28895766,Lian Bichsel,DAL,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Dec 22
+2026-12-19T18:30:53Z,2026-12-19,5fbd3fe7a4447a84,1757712,Tyler Seguin,DAL,opened,Lower Body - IR. Expected to be out until at least Dec 27
