@@ -3821,3 +3821,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-19T20:30:55Z,2026-12-19,3c40b6c23e53b96a,28895737,Logan Cooley,UTA,opened,Lower Body - Expected to be out until at least Dec 21
 2026-12-19T20:30:55Z,2026-12-19,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,type_changed,Head -> Upper Body
 2026-12-19T20:30:55Z,2026-12-19,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 21
+2026-12-19T21:30:55Z,2026-12-19,fcfe0e719bed5a7f,2198224,Jake DeBrusk,VAN,status_changed,IR. Expected to be out until at least Dec 19 -> IR. Expected to be out until at least Jan 9
