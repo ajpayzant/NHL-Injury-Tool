@@ -3871,3 +3871,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T23:01:14Z,2026-12-20,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
 2026-12-20T23:01:14Z,2026-12-20,2356b6365e12330d,26802446,Nicolas Daws,WPG,type_changed,Illness -> Undisclosed
 2026-12-20T23:01:14Z,2026-12-20,2356b6365e12330d,26802446,Nicolas Daws,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
+2026-12-20T23:45:53Z,2026-12-20,4f2770caa11796b1,3158656,Mitchell Chaffee,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
+2026-12-20T23:45:53Z,2026-12-20,7b25c85fb9acc516,2076022,Bo Horvat,NYI,type_changed,Undisclosed -> Lower Body
+2026-12-20T23:45:53Z,2026-12-20,7b25c85fb9acc516,2076022,Bo Horvat,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
