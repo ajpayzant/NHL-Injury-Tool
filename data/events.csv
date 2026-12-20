@@ -3835,3 +3835,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T03:31:09Z,2026-12-19,a15658175bda6eb5,2940992,Nils Lundkvist,DAL,opened,Undisclosed - Day-to-Day
 2026-12-20T03:31:09Z,2026-12-19,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 26
 2026-12-20T03:31:09Z,2026-12-19,002a60c75efcf90a,2879825,Stuart Skinner,WPG,opened,Undisclosed - Day-to-Day
+2026-12-20T04:31:04Z,2026-12-19,a15658175bda6eb5,2940992,Nils Lundkvist,DAL,type_changed,Undisclosed -> Illness
+2026-12-20T04:31:04Z,2026-12-19,2356b6365e12330d,26802446,Nicolas Daws,WPG,opened,Illness - Day-to-Day
+2026-12-20T04:31:04Z,2026-12-19,002a60c75efcf90a,2879825,Stuart Skinner,WPG,type_changed,Undisclosed -> Illness
