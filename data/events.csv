@@ -3830,3 +3830,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-19T23:30:58Z,2026-12-19,05f9945109df4b52,2147340,Yanni Gourde,TBL,type_changed,Undisclosed -> Lower Body
 2026-12-19T23:30:58Z,2026-12-19,05f9945109df4b52,2147340,Yanni Gourde,TBL,status_changed,Expected to be out until at least Dec 20 -> Expected to be out until at least Dec 28
 2026-12-19T23:30:58Z,2026-12-19,fcf2bdf2511244e9,1897689,Boone Jenner,WSH,status_changed,Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 12
+2026-12-20T00:30:57Z,2026-12-19,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,status_changed,Day-to-Day -> Expected to be out until at least Dec 20
