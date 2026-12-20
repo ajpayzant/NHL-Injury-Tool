@@ -3846,3 +3846,16 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T08:31:02Z,2026-12-20,5ddc52d6c4cb3793,29167365,Tom Willander,VAN,closed,off the report since 2026-12-19
 2026-12-20T10:45:52Z,2026-12-20,5d1025c90d6f9b82,26640187,Pavel Dorofeyev,NYR,closed,off the report since 2026-12-19
 2026-12-20T12:46:07Z,2026-12-20,ce8b7fd3ef26ea44,3149262,Spencer Knight,CHI,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
+2026-12-20T13:45:55Z,2026-12-20,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,Expected to be out until at least Dec 20 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,2664ad8f11ad2a47,2271613,Matt Grzelcyk,BUF,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 28
+2026-12-20T13:45:55Z,2026-12-20,349ce28d60dbc7c4,29404942,Zayne Parekh,CGY,status_changed,Expected to be out until at least Dec 22 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,e0cb3f1df6e49171,1639453,Tyler Myers,DAL,status_changed,Expected to be out until at least Dec 20 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,f0d595a250cbda23,29167184,Nate Danielson,DET,status_changed,Expected to be out until at least Dec 20 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,107cc173bc26bb6c,2275417,Sam Montembeault,DET,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 31
+2026-12-20T13:45:55Z,2026-12-20,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 28
+2026-12-20T13:45:55Z,2026-12-20,6a515644c6a0f337,26603201,Shakir Mukhamadullin,EDM,status_changed,Expected to be out until at least Dec 20 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,b43f7ec7be3c50fb,1966327,Chris Kreider,MTL,status_changed,IR. Expected to be out until at least Dec 22 -> IR. Expected to be out until at least Dec 26
+2026-12-20T13:45:55Z,2026-12-20,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 22 -> Expected to be out until at least Dec 26
+2026-12-20T13:45:55Z,2026-12-20,37d483df7fa3d029,2260804,Pavel Buchnevich,STL,status_changed,Expected to be out until at least Dec 21 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,3c40b6c23e53b96a,28895737,Logan Cooley,UTA,status_changed,Expected to be out until at least Dec 21 -> Day-to-Day
+2026-12-20T13:45:55Z,2026-12-20,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,status_changed,Expected to be out until at least Dec 21 -> Day-to-Day
