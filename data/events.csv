@@ -3838,3 +3838,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T04:31:04Z,2026-12-19,a15658175bda6eb5,2940992,Nils Lundkvist,DAL,type_changed,Undisclosed -> Illness
 2026-12-20T04:31:04Z,2026-12-19,2356b6365e12330d,26802446,Nicolas Daws,WPG,opened,Illness - Day-to-Day
 2026-12-20T04:31:04Z,2026-12-19,002a60c75efcf90a,2879825,Stuart Skinner,WPG,type_changed,Undisclosed -> Illness
+2026-12-20T05:31:06Z,2026-12-20,73197c9aa0a99e0f,2245507,Charlie McAvoy,BOS,closed,off the report since 2026-12-19
+2026-12-20T05:31:06Z,2026-12-20,8e4d8afb1e35c904,29167308,Gabe Perreault,NYR,closed,off the report since 2026-12-19
