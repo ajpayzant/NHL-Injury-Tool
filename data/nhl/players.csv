@@ -131,6 +131,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2147652,Brett Pesce,NJD,8477488,1994-11-15,D,roster,2026-11-12
 2178634,Ivan Provorov,CBJ,8478500,1997-01-13,D,roster,2026-09-30
 2178823,Noah Hanifin,VGK,8478396,1997-01-25,D,roster,2026-11-10
+2178852,Mikko Rantanen,DAL,8478420,1996-10-29,R,roster,2026-12-19
 2178853,Erik Cernak,TBL,8478416,1997-05-28,D,roster,2026-10-31
 2178854,Joel Eriksson Ek,MIN,8478493,1997-01-29,C,roster,2026-10-30
 2179103,Travis Konecny,PHI,8478439,1997-03-11,R,roster,2026-10-10
@@ -286,6 +287,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2879768,Mason Appleton,DET,8478891,1996-01-15,C,roster,2026-10-06
 2879779,Jesper Bratt,NJD,8479407,1998-07-30,L,roster,2026-12-01
 2879806,Brandon Hagel,TBL,8479542,1998-08-27,L,roster,2026-10-28
+2879825,Stuart Skinner,WPG,8479973,1998-11-01,G,roster,2026-12-19
 2879948,Roope Hintz,DAL,8478449,1996-11-17,C,roster,2026-10-18
 2879988,Alexei Toropchenko,STL,8480281,1999-06-25,R,roster (nickname),2026-10-03
 2879989,Jake Walman,EDM,8478013,1996-02-20,D,roster,2026-10-10
@@ -394,6 +396,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2940939,Quinn Hughes,MIN,8480800,1999-10-14,D,roster,2026-11-19
 2940987,Isac Lundestrom,CBJ,8480806,1999-11-06,C,roster,2026-09-24
 2940989,Joseph Veleno,NYR,8480813,2000-01-13,C,roster,2026-10-04
+2940992,Nils Lundkvist,DAL,8480878,2000-07-27,D,roster,2026-12-19
 2940993,K'Andre Miller,CAR,8480817,2000-01-21,D,roster,2026-11-25
 2940994,Jacob Bernard-Docker,DET,8480879,2000-06-30,D,roster,2026-09-25
 2940996,Rasmus Sandin,WSH,8480873,2000-03-07,D,roster,2026-09-24
