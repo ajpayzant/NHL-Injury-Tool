@@ -3863,3 +3863,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T16:45:55Z,2026-12-20,a4189af811306c16,2845125,Owen Tippett,PHI,opened,Undisclosed - Expected to be out until at least Dec 27
 2026-12-20T17:46:04Z,2026-12-20,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
 2026-12-20T17:46:04Z,2026-12-20,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 15
+2026-12-20T18:46:08Z,2026-12-20,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,type_changed,Upper Body -> Hand
+2026-12-20T18:46:08Z,2026-12-20,a4189af811306c16,2845125,Owen Tippett,PHI,type_changed,Undisclosed -> Lower Body
+2026-12-20T18:46:08Z,2026-12-20,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 28
