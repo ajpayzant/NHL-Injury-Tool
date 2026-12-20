@@ -3867,3 +3867,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-20T18:46:08Z,2026-12-20,a4189af811306c16,2845125,Owen Tippett,PHI,type_changed,Undisclosed -> Lower Body
 2026-12-20T18:46:08Z,2026-12-20,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 28
 2026-12-20T19:46:02Z,2026-12-20,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 20 -> IR. Expected to be out until at least Dec 22
+2026-12-20T20:45:57Z,2026-12-20,dffcfcf43e9f2b04,1960880,Jason Zucker,BUF,status_changed,Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Jan 9
