@@ -3904,3 +3904,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-21T13:15:57Z,2026-12-21,bb70ca66803c7d5a,2992322,Sean Durzi,NYR,closed,off the report since 2026-12-20
 2026-12-21T15:16:02Z,2026-12-21,cae814b778891533,2271608,Thatcher Demko,VAN,status_changed,IR. Expected to be out until at least Dec 21 -> IR. Expected to be out until at least Dec 26
 2026-12-21T15:16:02Z,2026-12-21,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Dec 21 -> Day-to-Day
+2026-12-21T16:01:10Z,2026-12-21,7b1bdfc7e1a2127e,2094585,Tristan Jarry,EDM,opened,Personal - IR. Expected to be out until at least Dec 27
+2026-12-21T16:01:10Z,2026-12-21,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Expected to be out until at least Dec 22 -> Day-to-Day
