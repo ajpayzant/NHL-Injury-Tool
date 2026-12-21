@@ -3907,3 +3907,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-21T16:01:10Z,2026-12-21,7b1bdfc7e1a2127e,2094585,Tristan Jarry,EDM,opened,Personal - IR. Expected to be out until at least Dec 27
 2026-12-21T16:01:10Z,2026-12-21,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Expected to be out until at least Dec 22 -> Day-to-Day
 2026-12-21T17:46:09Z,2026-12-21,7b25c85fb9acc516,2076022,Bo Horvat,NYI,status_changed,Expected to be out until at least Jan 20 -> IR. Expected to be out until at least Jan 20
+2026-12-21T19:01:10Z,2026-12-21,daa8f2bb8219e51e,2076018,Max Domi,TOR,status_changed,IR. Expected to be out until at least Apr 10 -> IR. Expected to be out until at least Sep 15
+2026-12-21T19:01:10Z,2026-12-21,9edb31f502dcddeb,2987952,Tyler Tucker,STL,closed,off the report since 2026-12-21
