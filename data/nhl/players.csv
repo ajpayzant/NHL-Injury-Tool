@@ -259,6 +259,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 26802557,Fedor Svechkov,COL,8482768,2003-04-05,C,roster,2026-12-03
 26802563,William Trudeau,NSH,8482806,2002-10-11,D,roster,2026-10-08
 2831871,Igor Shesterkin,NYR,8478048,1995-12-30,G,roster,2026-10-10
+2831903,Ilya Sorokin,NYI,8478009,1995-08-04,G,roster,2026-12-20
 2831960,Artem Zub,OTT,8482245,1995-10-03,D,roster,2026-09-24
 2832106,Kirill Kaprizov,MIN,8478864,1997-04-26,L,roster,2026-12-12
 2845123,Miro Heiskanen,DAL,8480036,1999-07-18,D,roster,2026-11-04
@@ -292,6 +293,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2879779,Jesper Bratt,NJD,8479407,1998-07-30,L,roster,2026-12-01
 2879806,Brandon Hagel,TBL,8479542,1998-08-27,L,roster,2026-10-28
 2879825,Stuart Skinner,WPG,8479973,1998-11-01,G,roster,2026-12-19
+2879869,Beck Malenstyn,BUF,8479359,1998-02-04,L,roster,2026-12-20
 2879948,Roope Hintz,DAL,8478449,1996-11-17,C,roster,2026-10-18
 2879988,Alexei Toropchenko,STL,8480281,1999-06-25,R,roster (nickname),2026-10-03
 2879989,Jake Walman,EDM,8478013,1996-02-20,D,roster,2026-10-10
