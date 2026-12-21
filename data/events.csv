@@ -3883,3 +3883,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-21T01:15:49Z,2026-12-20,6a515644c6a0f337,26603201,Shakir Mukhamadullin,EDM,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
 2026-12-21T01:15:49Z,2026-12-20,7b25c85fb9acc516,2076022,Bo Horvat,NYI,status_changed,Expected to be out until at least Dec 22 -> Expected to be out until at least Jan 20
 2026-12-21T01:15:49Z,2026-12-20,4f2770caa11796b1,3158656,Mitchell Chaffee,NYI,status_changed,Expected to be out until at least Dec 22 -> Expected to be out until at least Dec 30
+2026-12-21T02:00:53Z,2026-12-20,2356b6365e12330d,26802446,Nicolas Daws,WPG,status_changed,Expected to be out until at least Dec 22 -> Expected to be out until at least Dec 26
