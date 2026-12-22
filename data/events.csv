@@ -3913,3 +3913,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-21T22:01:09Z,2026-12-21,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 22
 2026-12-21T23:01:15Z,2026-12-21,6460c9ff2cebc551,29167273,Matvei Michkov,PHI,opened,Upper Body - Expected to be out until at least Dec 27
 2026-12-22T01:16:05Z,2026-12-21,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,type_changed,Undisclosed -> Lower Body
+2026-12-22T02:01:10Z,2026-12-21,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
