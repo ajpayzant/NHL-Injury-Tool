@@ -3929,3 +3929,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-22T16:16:10Z,2026-12-22,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
 2026-12-22T16:16:10Z,2026-12-22,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 30
 2026-12-22T16:16:10Z,2026-12-22,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,IR. Expected to be out until at least Dec 22 -> IR. Expected to be out until at least Dec 26
+2026-12-22T17:30:56Z,2026-12-22,587fea64619fdb0d,2858551,Ukko-Pekka Luukkonen,BUF,opened,Lower Body - Expected to be out until at least Dec 26
+2026-12-22T17:30:56Z,2026-12-22,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
+2026-12-22T17:30:56Z,2026-12-22,378e52a36c238af1,2245484,Samuel Girard,PIT,opened,Lower Body - Expected to be out until at least Dec 26
