@@ -3933,3 +3933,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-22T17:30:56Z,2026-12-22,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
 2026-12-22T17:30:56Z,2026-12-22,378e52a36c238af1,2245484,Samuel Girard,PIT,opened,Lower Body - Expected to be out until at least Dec 26
 2026-12-22T18:01:07Z,2026-12-22,5fbd3fe7a4447a84,1757712,Tyler Seguin,DAL,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 12
+2026-12-22T18:45:47Z,2026-12-22,59e2cbeda8524b1c,1707557,Ben Chiarot,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
+2026-12-22T18:45:47Z,2026-12-22,3e6319cf05807b6c,2146557,Kevin Fiala,LAK,opened,Personal - Expected to be out until at least Dec 26
+2026-12-22T18:45:47Z,2026-12-22,4bf82335161b6f8b,26799792,Tyrel Bauer,WPG,opened,Personal - IR. Expected to be out until at least Dec 26
+2026-12-22T18:45:47Z,2026-12-22,1be3ea457c3fcdb2,28899568,Elias Salomonsson,WPG,type_changed,Undisclosed -> Lower Body
+2026-12-22T18:45:47Z,2026-12-22,1be3ea457c3fcdb2,28899568,Elias Salomonsson,WPG,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
