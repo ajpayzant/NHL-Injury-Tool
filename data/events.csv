@@ -3943,3 +3943,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-22T20:45:43Z,2026-12-22,5fbd3fe7a4447a84,1757712,Tyler Seguin,DAL,status_changed,IR. Expected to be out until at least Jan 12 -> IR. Expected to be out until at least Jan 17
 2026-12-22T20:45:43Z,2026-12-22,a4189af811306c16,2845125,Owen Tippett,PHI,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 7
 2026-12-22T22:45:48Z,2026-12-22,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,opened,Illness - Expected to be out until at least Dec 26
+2026-12-23T02:45:53Z,2026-12-22,b07cb47b68d6c9cc,29222757,Dmitri Voronkov,CBJ,opened,Lower Body - Day-to-Day
+2026-12-23T02:45:53Z,2026-12-22,1be43ca6dffc64cc,2858554,Jason Robertson,DAL,opened,Lower Body - Day-to-Day
+2026-12-23T02:45:53Z,2026-12-22,21213b8ca927e040,2198285,Rasmus Andersson,VGK,opened,Lower Body - Expected to be out until at least Dec 26
