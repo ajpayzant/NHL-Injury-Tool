@@ -3986,3 +3986,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-23T17:16:00Z,2026-12-23,4f2770caa11796b1,3158656,Mitchell Chaffee,NYI,status_changed,Expected to be out until at least Dec 30 -> Expected to be out until at least Jan 2
 2026-12-23T17:16:00Z,2026-12-23,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-22
 2026-12-23T17:16:00Z,2026-12-23,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-22
+2026-12-23T17:31:04Z,2026-12-23,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-22
+2026-12-23T17:31:04Z,2026-12-23,c7db43d44a79272c,29167287,Quentin Musty,SJS,reopened,was marked returned 2026-12-22
+2026-12-23T17:31:04Z,2026-12-23,fd626d5fe3ebd49f,2233024,Miles Wood,TOR,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 30
+2026-12-23T17:31:04Z,2026-12-23,5ffabd583e44135a,26799690,William Villeneuve,TOR,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 4
+2026-12-23T17:31:04Z,2026-12-23,ca5be578d0498fea,28968763,Marshall Rifai,TOR,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Jan 2
+2026-12-23T17:31:04Z,2026-12-23,1d458c9d5cac8cea,2279395,Guillaume Brisebois,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 18
+2026-12-23T17:31:04Z,2026-12-23,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,status_changed,Expected to be out until at least Jan 5 -> Expected to be out until at least Jan 16
