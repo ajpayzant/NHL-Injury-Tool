@@ -3949,3 +3949,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-23T03:45:56Z,2026-12-22,90f0eb5e62bb5dbb,50054748,Ivar Stenberg,SJS,opened,Lower Body - Expected to be out until at least Dec 26
 2026-12-23T03:45:56Z,2026-12-22,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 26
 2026-12-23T04:31:05Z,2026-12-22,9bfb7bc33b6ee743,2000680,Andrei Vasilevskiy,TBL,closed,off the report since 2026-12-22
+2026-12-23T04:46:05Z,2026-12-22,1e88ea2e79bd0b35,50001161,Michael Misa,SJS,opened,Upper Body - Day-to-Day
+2026-12-23T04:46:05Z,2026-12-22,ac4948549083aeb4,26798910,Ryker Evans,SEA,opened,Upper Body - Day-to-Day

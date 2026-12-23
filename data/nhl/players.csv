@@ -223,6 +223,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 26657143,Cam York,PHI,8481546,2001-01-05,D,roster,2026-10-10
 26798877,Chase Stillman,DET,8482714,2003-03-19,R,search,2026-10-03
 26798892,Justin Danforth,BUF,8479941,1993-03-15,R,roster,2026-10-19
+26798910,Ryker Evans,SEA,8482858,2001-12-13,D,roster,2026-12-22
 26798940,William Eklund,OTT,8482667,2002-10-12,L,roster,2026-10-08
 26798991,Dylan Guenther,UTA,8482699,2003-04-10,R,roster,2026-11-10
 26798994,Colton Dach,EDM,8482703,2003-01-04,C,roster,2026-10-07
@@ -465,6 +466,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 50001142,Benjamin Kindel,PIT,8485414,2007-04-19,C,roster (nickname),2026-09-24
 50001155,Porter Martone,PHI,8485406,2006-10-26,R,roster,2026-12-08
 50001158,Roger McQueen,ANA,8485400,2006-10-02,C,roster,2026-12-01
+50001161,Michael Misa,SJS,8485402,2007-02-16,C,roster,2026-12-22
 50001174,Jake O'Brien,SEA,8485383,2007-06-16,C,search,2026-09-27
 50001179,Bryce Pickford,MTL,8485218,2006-04-02,D,search,2026-09-29
 50001324,Maxim Shabanov,MIN,8485702,2000-10-07,R,roster,2026-10-22
