@@ -4036,3 +4036,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T18:30:56Z,2026-12-26,4bfd9dee23727d55,26799444,Cole Koepke,WPG,opened,Illness - Expected to be out until at least Dec 28
 2026-12-26T19:31:07Z,2026-12-26,349ce28d60dbc7c4,29404942,Zayne Parekh,CGY,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
 2026-12-26T19:31:07Z,2026-12-26,d0f48e86438fb930,3130083,Bowen Byram,CHI,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 2
+2026-12-26T20:31:06Z,2026-12-26,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 9
+2026-12-26T20:31:06Z,2026-12-26,1e88ea2e79bd0b35,50001161,Michael Misa,SJS,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
+2026-12-26T20:31:06Z,2026-12-26,7f5118a176605346,29406961,Igor Chernyshov,SJS,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 28
