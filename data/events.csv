@@ -4010,3 +4010,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T15:31:02Z,2026-12-26,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 30
 2026-12-26T15:31:02Z,2026-12-26,cae814b778891533,2271608,Thatcher Demko,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 9
 2026-12-26T15:31:02Z,2026-12-26,a43b995ad29d3440,2094777,Dylan DeMelo,WPG,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 11
+2026-12-26T16:30:52Z,2026-12-26,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,reopened,was marked returned 2026-12-23
+2026-12-26T16:30:52Z,2026-12-26,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-23
+2026-12-26T16:30:52Z,2026-12-26,378e52a36c238af1,2245484,Samuel Girard,PIT,status_changed,Day-to-Day -> IR. Expected to be out until at least Dec 29
+2026-12-26T16:30:52Z,2026-12-26,c7db43d44a79272c,29167287,Quentin Musty,SJS,reopened,was marked returned 2026-12-23
+2026-12-26T16:30:52Z,2026-12-26,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-23
+2026-12-26T16:30:52Z,2026-12-26,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-23
+2026-12-26T16:30:52Z,2026-12-26,a0154f41cd439774,2245501,Jordan Kyrou,WSH,opened,Upper Body - Expected to be out until at least Dec 28
+2026-12-26T16:30:52Z,2026-12-26,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 28
