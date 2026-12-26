@@ -4042,3 +4042,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T21:31:09Z,2026-12-26,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
 2026-12-26T21:31:09Z,2026-12-26,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,status_changed,IR. Expected to be out until at least Jan 3 -> IR. Expected to be out until at least Jan 1
 2026-12-26T22:30:59Z,2026-12-26,1840425c96b40ea3,2992841,Logan O'Connor,COL,status_changed,Expected to be out until at least Dec 27 -> Day-to-Day
+2026-12-26T23:31:04Z,2026-12-26,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Dec 30
+2026-12-26T23:31:04Z,2026-12-26,b07cb47b68d6c9cc,29222757,Dmitri Voronkov,CBJ,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
+2026-12-26T23:31:04Z,2026-12-26,fb0e286420d592ea,28902979,Sandis Vilmanis,FLA,opened,Undisclosed - Expected to be out until at least Dec 28
