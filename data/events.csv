@@ -4026,3 +4026,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T17:31:04Z,2026-12-26,ec98bf6d9cecf4ee,26798940,William Eklund,OTT,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Jan 12
 2026-12-26T17:31:04Z,2026-12-26,d60bb5c795b572b6,26799012,Pontus Holmberg,TBL,status_changed,IR. Expected to be out until at least Dec 31 -> IR. Expected to be out until at least Jan 2
 2026-12-26T17:31:04Z,2026-12-26,64534d633d9c316b,1771089,Christopher Tanev,TOR,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 29
+2026-12-26T18:30:56Z,2026-12-26,1be43ca6dffc64cc,2858554,Jason Robertson,DAL,status_changed,Day-to-Day -> Expected to be out until at least Jan 15
+2026-12-26T18:30:56Z,2026-12-26,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,type_changed,Hand -> Finger
+2026-12-26T18:30:56Z,2026-12-26,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,status_changed,IR. Expected to be out until at least Jan 17 -> IR. Expected to be out until at least Feb 8
+2026-12-26T18:30:56Z,2026-12-26,5fbd3fe7a4447a84,1757712,Tyler Seguin,DAL,status_changed,IR. Expected to be out until at least Jan 17 -> IR. Expected to be out until at least Jan 6
+2026-12-26T18:30:56Z,2026-12-26,a10f12740ae7b58c,2845131,Cody Glass,NJD,opened,Upper Body - Expected to be out until at least Dec 29
+2026-12-26T18:30:56Z,2026-12-26,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
+2026-12-26T18:30:56Z,2026-12-26,64534d633d9c316b,1771089,Christopher Tanev,TOR,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 26
+2026-12-26T18:30:56Z,2026-12-26,4bfd9dee23727d55,26799444,Cole Koepke,WPG,opened,Illness - Expected to be out until at least Dec 28
