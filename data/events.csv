@@ -4000,3 +4000,13 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T05:01:02Z,2026-12-26,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,closed,off the report since 2026-12-23
 2026-12-26T05:01:02Z,2026-12-26,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,closed,off the report since 2026-12-23
 2026-12-26T05:01:02Z,2026-12-26,620048a7bd273eb4,1282170,Logan Couture,SJS,closed,off the report since 2026-12-23
+2026-12-26T15:31:02Z,2026-12-26,5edca1a4703a2ac1,28895775,Noah Ostlund,BUF,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 30
+2026-12-26T15:31:02Z,2026-12-26,a6920bcd699622af,26799324,Brennan Othmann,CGY,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 29
+2026-12-26T15:31:02Z,2026-12-26,ba675cbbfb6606f7,1707422,Darcy Kuemper,LAK,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 28
+2026-12-26T15:31:02Z,2026-12-26,a8c20a1740124445,2094560,Anthony Duclair,NYI,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 9
+2026-12-26T15:31:02Z,2026-12-26,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 13
+2026-12-26T15:31:02Z,2026-12-26,7082c7154eb7c8e2,2147580,Trevor van Riemsdyk,PIT,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 29
+2026-12-26T15:31:02Z,2026-12-26,d60bb5c795b572b6,26799012,Pontus Holmberg,TBL,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 31
+2026-12-26T15:31:02Z,2026-12-26,b66fb458b2e4378a,2845320,Filip Chytil,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 30
+2026-12-26T15:31:02Z,2026-12-26,cae814b778891533,2271608,Thatcher Demko,VAN,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 9
+2026-12-26T15:31:02Z,2026-12-26,a43b995ad29d3440,2094777,Dylan DeMelo,WPG,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Jan 11
