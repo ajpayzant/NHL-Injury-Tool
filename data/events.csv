@@ -4019,3 +4019,10 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-26T16:30:52Z,2026-12-26,a0154f41cd439774,2245501,Jordan Kyrou,WSH,opened,Upper Body - Expected to be out until at least Dec 28
 2026-12-26T16:30:52Z,2026-12-26,e515eeedacd3b8a1,2245473,Jakob Chychrun,WSH,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 28
 2026-12-26T17:16:04Z,2026-12-26,4bf82335161b6f8b,26799792,Tyrel Bauer,WPG,closed,off the report since 2026-12-26
+2026-12-26T17:31:04Z,2026-12-26,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,Day-to-Day -> Expected to be out until at least Dec 30
+2026-12-26T17:31:04Z,2026-12-26,246e487614094a1d,28895785,Jiri Kulich,BUF,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
+2026-12-26T17:31:04Z,2026-12-26,587fea64619fdb0d,2858551,Ukko-Pekka Luukkonen,BUF,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
+2026-12-26T17:31:04Z,2026-12-26,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Day-to-Day -> Expected to be out until at least Dec 27
+2026-12-26T17:31:04Z,2026-12-26,ec98bf6d9cecf4ee,26798940,William Eklund,OTT,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Jan 12
+2026-12-26T17:31:04Z,2026-12-26,d60bb5c795b572b6,26799012,Pontus Holmberg,TBL,status_changed,IR. Expected to be out until at least Dec 31 -> IR. Expected to be out until at least Jan 2
+2026-12-26T17:31:04Z,2026-12-26,64534d633d9c316b,1771089,Christopher Tanev,TOR,status_changed,IR. Expected to be out until at least Dec 26 -> IR. Expected to be out until at least Dec 29
