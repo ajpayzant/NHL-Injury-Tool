@@ -4103,3 +4103,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T20:01:12Z,2026-12-27,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
 2026-12-27T20:01:12Z,2026-12-27,c39bdfe1bcefbcbd,2147354,Dylan Larkin,MTL,status_changed,Expected to be out until at least Jan 30 -> IR. Expected to be out until at least Jan 30
 2026-12-27T20:01:12Z,2026-12-27,ac4948549083aeb4,26798910,Ryker Evans,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 16
+2026-12-27T21:01:00Z,2026-12-27,2e4f057014900cc6,2245481,Trent Frederic,EDM,type_changed,Undisclosed -> Upper Body
