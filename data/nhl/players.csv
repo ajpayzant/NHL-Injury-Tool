@@ -105,6 +105,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2094777,Dylan DeMelo,WPG,8476331,1993-05-01,D,roster,2026-11-13
 2094805,Nate Schmidt,UTA,8477220,1991-07-16,D,roster,2026-11-06
 2095289,Daniil Tarasov,DET,8480193,1999-03-27,G,roster,2026-10-22
+2146553,Viktor Arvidsson,DET,8478042,1993-04-08,L,roster,2026-12-26
 2146557,Kevin Fiala,LAK,8477942,1996-07-22,L,roster,2026-09-24
 2147148,Haydn Fleury,WPG,8477938,1996-07-08,D,roster,2026-11-06
 2147156,Barclay Goodrow,SJS,8476624,1993-02-26,C,roster,2026-10-12
@@ -451,6 +452,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 3140864,Nicholas Robertson,PIT,8481582,2001-09-11,L,roster (nickname),2026-11-19
 3149262,Spencer Knight,CHI,8481519,2001-04-19,G,roster,2026-12-19
 3149263,Alex Turcotte,LAK,8481532,2001-02-26,C,roster,2026-10-09
+3158615,Jeremy Swayman,BOS,8480280,1998-11-24,G,roster,2026-12-26
 3158655,Mattias Samuelsson,BUF,8480807,2000-03-14,D,roster,2026-09-24
 3158656,Mitchell Chaffee,NYI,8482070,1998-01-26,R,roster,2026-12-19
 3166626,Matias Maccelli,NYI,8481711,2000-10-14,L,roster,2026-10-18
