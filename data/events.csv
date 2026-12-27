@@ -4056,3 +4056,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T03:45:58Z,2026-12-26,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
 2026-12-27T03:45:58Z,2026-12-26,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
 2026-12-27T04:30:56Z,2026-12-26,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,closed,off the report since 2026-12-26
+2026-12-27T04:45:58Z,2026-12-26,c39bdfe1bcefbcbd,2147354,Dylan Larkin,MTL,opened,Undisclosed - Day-to-Day
+2026-12-27T04:45:58Z,2026-12-26,a5838bc8efa14c96,26603173,Mavrik Bourque,NSH,opened,Upper Body - Day-to-Day
