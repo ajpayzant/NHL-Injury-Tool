@@ -4067,3 +4067,21 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T09:45:56Z,2026-12-27,6460c9ff2cebc551,29167273,Matvei Michkov,PHI,closed,off the report since 2026-12-26
 2026-12-27T09:45:56Z,2026-12-27,ce8b7fd3ef26ea44,3149262,Spencer Knight,CHI,closed,off the report since 2026-12-26
 2026-12-27T10:45:51Z,2026-12-27,59e2cbeda8524b1c,1707557,Ben Chiarot,DET,closed,off the report since 2026-12-26
+2026-12-27T14:46:00Z,2026-12-27,49f057c06ae5443c,26802510,Jeff Malott,ANA,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 5
+2026-12-27T14:46:00Z,2026-12-27,64c8aa322e89eb56,29700946,Tim Washe,ANA,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 16
+2026-12-27T14:46:00Z,2026-12-27,587fea64619fdb0d,2858551,Ukko-Pekka Luukkonen,BUF,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,246e487614094a1d,28895785,Jiri Kulich,BUF,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,349ce28d60dbc7c4,29404942,Zayne Parekh,CGY,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,status_changed,Expected to be out until at least Dec 27 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,635243971236cf64,2146553,Viktor Arvidsson,DET,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,2e4f057014900cc6,2245481,Trent Frederic,EDM,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 2
+2026-12-27T14:46:00Z,2026-12-27,fb0e286420d592ea,28902979,Sandis Vilmanis,FLA,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Dec 27 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Expected to be out until at least Dec 27 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,66275bf29a5bafd6,2940989,Joseph Veleno,NYR,status_changed,IR. Expected to be out until at least Dec 27 -> IR. Expected to be out until at least Jan 3
+2026-12-27T14:46:00Z,2026-12-27,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,1e88ea2e79bd0b35,50001161,Michael Misa,SJS,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,a0154f41cd439774,2245501,Jordan Kyrou,WSH,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-27T14:46:00Z,2026-12-27,4bfd9dee23727d55,26799444,Cole Koepke,WPG,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
