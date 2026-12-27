@@ -4050,3 +4050,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T00:31:06Z,2026-12-26,bafd6e6e4f626538,1128973,Evgeni Malkin,PIT,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
 2026-12-27T02:40:10Z,2026-12-26,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,opened,Lower Body - Day-to-Day
 2026-12-27T02:40:10Z,2026-12-26,f37445f1917c2320,28895743,Juraj Slafkovsky,MTL,opened,Lower Body - Day-to-Day
+2026-12-27T03:45:58Z,2026-12-26,87a2e3436ca4f279,3158615,Jeremy Swayman,BOS,type_changed,Undisclosed -> Illness
+2026-12-27T03:45:58Z,2026-12-26,87a2e3436ca4f279,3158615,Jeremy Swayman,BOS,status_changed,Expected to be out until at least Dec 27 -> Expected to be out until at least Dec 30
+2026-12-27T03:45:58Z,2026-12-26,3c8e5dc673812270,2845705,Josh Norris,BUF,opened,Undisclosed - Day-to-Day
+2026-12-27T03:45:58Z,2026-12-26,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
+2026-12-27T03:45:58Z,2026-12-26,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
