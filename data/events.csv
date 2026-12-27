@@ -4099,3 +4099,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T18:45:44Z,2026-12-27,5edca1a4703a2ac1,28895775,Noah Ostlund,BUF,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 2
 2026-12-27T18:45:44Z,2026-12-27,cbbc9158761d543a,2269435,Casey DeSmith,DAL,opened,Personal - Expected to be out until at least Dec 31
 2026-12-27T18:45:44Z,2026-12-27,872fadf3946b123c,26799300,Cole Reinhardt,VAN,opened,Abdomen - Expected to be out until at least Jan 16
+2026-12-27T20:01:12Z,2026-12-27,96c3600652cc146f,1707405,Marcus Foligno,MIN,opened,Undisclosed - Day-to-Day
+2026-12-27T20:01:12Z,2026-12-27,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
+2026-12-27T20:01:12Z,2026-12-27,c39bdfe1bcefbcbd,2147354,Dylan Larkin,MTL,status_changed,Expected to be out until at least Jan 30 -> IR. Expected to be out until at least Jan 30
+2026-12-27T20:01:12Z,2026-12-27,ac4948549083aeb4,26798910,Ryker Evans,SEA,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 16
