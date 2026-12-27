@@ -4106,3 +4106,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T21:01:00Z,2026-12-27,2e4f057014900cc6,2245481,Trent Frederic,EDM,type_changed,Undisclosed -> Upper Body
 2026-12-27T22:01:05Z,2026-12-27,1840425c96b40ea3,2992841,Logan O'Connor,COL,status_changed,Day-to-Day -> Expected to be out until at least Dec 31
 2026-12-27T22:01:05Z,2026-12-27,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
+2026-12-27T22:45:48Z,2026-12-27,6a515644c6a0f337,26603201,Shakir Mukhamadullin,EDM,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
+2026-12-27T22:45:48Z,2026-12-27,9848442aa1e4ae37,3116222,Mikey Anderson,LAK,opened,Lower Body - IR. Expected to be out until at least Jan 4
