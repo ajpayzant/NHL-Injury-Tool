@@ -190,6 +190,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2269432,Alexandre Carrier,MTL,8478851,1996-10-08,D,roster,2026-10-04
 2269433,Anthony Cirelli,TBL,8478519,1997-07-15,C,roster,2026-10-21
 2269434,J.T. Compher,DET,8477456,1995-04-08,L,roster,2026-10-06
+2269435,Casey DeSmith,DAL,8479193,1991-08-13,G,roster,2026-12-27
 2269437,Andreas Englund,DET,8477971,1996-01-21,D,search,2026-09-30
 2269463,Trevor Moore,LAK,8479675,1995-03-31,L,roster,2026-11-19
 2269473,Jack Roslovic,TOR,8478458,1997-01-29,C,roster,2026-11-09
@@ -235,6 +236,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 26799195,Jacob Melanson,SEA,8482874,2003-04-22,R,roster,2026-10-03
 26799243,Tyson Kozak,BUF,8482896,2002-12-29,C,roster,2026-11-24
 26799264,Oskar Back,DAL,8480840,2000-03-12,C,roster,2026-10-18
+26799300,Cole Reinhardt,VAN,8481133,2000-02-01,L,roster,2026-12-27
 26799321,Zachary L'Heureux,COL,8482742,2003-05-15,L,roster,2026-09-28
 26799324,Brennan Othmann,CGY,8482747,2003-01-05,L,roster,2026-10-29
 26799378,Walker Duehr,WPG,8482652,1997-11-23,R,search,2026-09-29

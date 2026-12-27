@@ -4094,3 +4094,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T17:46:00Z,2026-12-27,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,IR. Expected to be out until at least Dec 31 -> IR. Expected to be out until at least Dec 29
 2026-12-27T17:46:00Z,2026-12-27,e17b195887fb8f19,2992094,Connor Dewar,PIT,opened,Lower Body - Day-to-Day
 2026-12-27T17:46:00Z,2026-12-27,f7022e7dc6af3b71,2845708,Elias Pettersson,VAN,status_changed,Expected to be out until at least Jan 16 -> IR. Expected to be out until at least Jan 16
+2026-12-27T18:45:44Z,2026-12-27,3c8e5dc673812270,2845705,Josh Norris,BUF,type_changed,Undisclosed -> Leg
+2026-12-27T18:45:44Z,2026-12-27,3c8e5dc673812270,2845705,Josh Norris,BUF,status_changed,Day-to-Day -> Expected to be out until at least Jan 9
+2026-12-27T18:45:44Z,2026-12-27,5edca1a4703a2ac1,28895775,Noah Ostlund,BUF,status_changed,IR. Expected to be out until at least Dec 30 -> IR. Expected to be out until at least Jan 2
+2026-12-27T18:45:44Z,2026-12-27,cbbc9158761d543a,2269435,Casey DeSmith,DAL,opened,Personal - Expected to be out until at least Dec 31
+2026-12-27T18:45:44Z,2026-12-27,872fadf3946b123c,26799300,Cole Reinhardt,VAN,opened,Abdomen - Expected to be out until at least Jan 16
