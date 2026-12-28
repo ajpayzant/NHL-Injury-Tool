@@ -4108,3 +4108,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-27T22:01:05Z,2026-12-27,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
 2026-12-27T22:45:48Z,2026-12-27,6a515644c6a0f337,26603201,Shakir Mukhamadullin,EDM,status_changed,Day-to-Day -> Expected to be out until at least Dec 28
 2026-12-27T22:45:48Z,2026-12-27,9848442aa1e4ae37,3116222,Mikey Anderson,LAK,opened,Lower Body - IR. Expected to be out until at least Jan 4
+2026-12-28T00:01:06Z,2026-12-27,c39bdfe1bcefbcbd,2147354,Dylan Larkin,MTL,status_changed,IR. Expected to be out until at least Jan 30 -> IR. Expected to be out until at least Feb 13
+2026-12-28T00:01:06Z,2026-12-27,f37445f1917c2320,28895743,Juraj Slafkovsky,MTL,status_changed,Expected to be out until at least Jan 23 -> Expected to be out until at least Feb 13
+2026-12-28T00:01:06Z,2026-12-27,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 30
