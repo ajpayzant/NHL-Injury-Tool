@@ -4145,3 +4145,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T18:45:50Z,2026-12-28,96c3600652cc146f,1707405,Marcus Foligno,MIN,type_changed,Undisclosed -> Lower Body
 2026-12-28T18:45:50Z,2026-12-28,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,status_changed,Expected to be out until at least Jan 1 -> Expected to be out until at least Jan 5
 2026-12-28T18:45:50Z,2026-12-28,7f5118a176605346,29406961,Igor Chernyshov,SJS,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Dec 29
+2026-12-28T19:45:51Z,2026-12-28,597699a93b460550,2094579,Erik Haula,LAK,opened,Undisclosed - Day-to-Day
+2026-12-28T19:45:51Z,2026-12-28,9848442aa1e4ae37,3116222,Mikey Anderson,LAK,status_changed,IR. Expected to be out until at least Jan 4 -> IR. Expected to be out until at least Jan 9
+2026-12-28T19:45:51Z,2026-12-28,7ac871bdfac76c2b,26799741,Zack Ostapchuk,SJS,opened,Lower Body - Expected to be out until at least Jan 9
+2026-12-28T19:45:51Z,2026-12-28,1e88ea2e79bd0b35,50001161,Michael Misa,SJS,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
+2026-12-28T19:45:51Z,2026-12-28,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
+2026-12-28T19:45:51Z,2026-12-28,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Dec 29

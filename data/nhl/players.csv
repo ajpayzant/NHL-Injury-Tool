@@ -99,6 +99,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2094547,William Carrier,CAR,8477478,1994-12-20,L,roster,2026-11-08
 2094560,Anthony Duclair,NYI,8477407,1995-08-26,L,roster,2026-11-28
 2094574,Ryan Graves,PIT,8477435,1995-05-21,D,roster,2026-09-26
+2094579,Erik Haula,LAK,8475287,1991-03-23,L,roster,2026-12-28
 2094585,Tristan Jarry,EDM,8477465,1995-04-29,G,roster,2026-11-05
 2094594,Nikita Kucherov,TBL,8476453,1993-06-17,R,roster,2026-11-28
 2094615,Connor Murphy,EDM,8476473,1993-03-26,D,roster,2026-12-10
@@ -250,6 +251,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 26799507,Pyotr Kochetkov,CAR,8481611,1999-06-25,G,roster,2026-11-17
 26799648,Helge Grans,PHI,8482169,2002-05-10,D,roster,2026-09-28
 26799690,William Villeneuve,TOR,8482174,2002-03-20,D,search,2026-09-29
+26799741,Zack Ostapchuk,SJS,8482859,2003-05-29,C,roster,2026-12-28
 26799792,Tyrel Bauer,WPG,8482459,2002-03-23,D,search,2026-12-22
 26799816,Logan Stankoven,CAR,8482702,2003-02-26,C,roster,2026-11-30
 26802435,Tristan Broz,PIT,8482698,2002-10-10,C,search,2026-09-28
