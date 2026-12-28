@@ -4155,3 +4155,7 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T20:45:55Z,2026-12-28,a5838bc8efa14c96,26603173,Mavrik Bourque,NSH,status_changed,Day-to-Day -> Expected to be out until at least Jan 5
 2026-12-28T20:45:55Z,2026-12-28,7ac871bdfac76c2b,26799741,Zack Ostapchuk,SJS,status_changed,Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Jan 9
 2026-12-28T21:45:49Z,2026-12-28,a6e93c889e9f34ad,2921773,Troy Terry,ANA,status_changed,Expected to be out until at least Jan 3 -> IR. Expected to be out until at least Jan 3
+2026-12-28T22:40:45Z,2026-12-28,dffcfcf43e9f2b04,1960880,Jason Zucker,BUF,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Dec 30
+2026-12-28T22:40:45Z,2026-12-28,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,status_changed,Expected to be out until at least Jan 5 -> IR. Expected to be out until at least Jan 7
+2026-12-28T22:40:45Z,2026-12-28,60fbec413d2ed2ce,26802550,Mackie Samoskevich,SEA,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Dec 29
+2026-12-28T22:40:45Z,2026-12-28,a1af0d5dbf8f5b5c,28975637,Arsh Bains,VAN,type_changed,Undisclosed -> Upper Body
