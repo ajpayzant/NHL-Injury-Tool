@@ -4137,3 +4137,11 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T16:45:56Z,2026-12-28,33e283d6f7d1beda,2880258,Matt Roy,WSH,opened,Undisclosed - Day-to-Day
 2026-12-28T16:45:56Z,2026-12-28,a43b995ad29d3440,2094777,Dylan DeMelo,WPG,status_changed,IR. Expected to be out until at least Jan 11 -> IR. Expected to be out until at least Dec 28
 2026-12-28T17:46:09Z,2026-12-28,7432537947fbe956,1897737,Vladislav Namestnikov,WPG,opened,Illness - Day-to-Day
+2026-12-28T18:45:50Z,2026-12-28,c6f64de83b05cad9,1240390,Patrick Kane,CHI,reopened,was marked returned 2026-12-26
+2026-12-28T18:45:50Z,2026-12-28,c6f64de83b05cad9,1240390,Patrick Kane,CHI,type_changed,Lower Body -> Foot
+2026-12-28T18:45:50Z,2026-12-28,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,IR. Expected to be out until at least Dec 27 -> Day-to-Day
+2026-12-28T18:45:50Z,2026-12-28,5626feba1b2f4484,2000678,Teuvo Teravainen,CHI,opened,Lower Body - Day-to-Day
+2026-12-28T18:45:50Z,2026-12-28,635243971236cf64,2146553,Viktor Arvidsson,DET,status_changed,Day-to-Day -> Expected to be out until at least Dec 29
+2026-12-28T18:45:50Z,2026-12-28,96c3600652cc146f,1707405,Marcus Foligno,MIN,type_changed,Undisclosed -> Lower Body
+2026-12-28T18:45:50Z,2026-12-28,8a6ef54bb6fb1de6,1628804,Zach Bogosian,MIN,status_changed,Expected to be out until at least Jan 1 -> Expected to be out until at least Jan 5
+2026-12-28T18:45:50Z,2026-12-28,7f5118a176605346,29406961,Igor Chernyshov,SJS,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Dec 29
