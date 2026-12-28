@@ -4114,3 +4114,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T01:01:04Z,2026-12-27,872fadf3946b123c,26799300,Cole Reinhardt,VAN,status_changed,Expected to be out until at least Jan 16 -> IR. Expected to be out until at least Jan 16
 2026-12-28T03:30:47Z,2026-12-27,77d14fc8b7d8abbc,2269093,Ville Husso,ANA,opened,Lower Body - Expected to be out until at least Dec 29
 2026-12-28T06:01:11Z,2026-12-28,4bfd9dee23727d55,26799444,Cole Koepke,WPG,closed,off the report since 2026-12-27
+2026-12-28T06:45:59Z,2026-12-28,fb0e286420d592ea,28902979,Sandis Vilmanis,FLA,closed,off the report since 2026-12-27
+2026-12-28T06:45:59Z,2026-12-28,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,closed,off the report since 2026-12-27
