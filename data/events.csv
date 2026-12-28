@@ -4113,3 +4113,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T00:01:06Z,2026-12-27,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Day-to-Day -> Expected to be out until at least Dec 30
 2026-12-28T01:01:04Z,2026-12-27,872fadf3946b123c,26799300,Cole Reinhardt,VAN,status_changed,Expected to be out until at least Jan 16 -> IR. Expected to be out until at least Jan 16
 2026-12-28T03:30:47Z,2026-12-27,77d14fc8b7d8abbc,2269093,Ville Husso,ANA,opened,Lower Body - Expected to be out until at least Dec 29
+2026-12-28T06:01:11Z,2026-12-28,4bfd9dee23727d55,26799444,Cole Koepke,WPG,closed,off the report since 2026-12-27
