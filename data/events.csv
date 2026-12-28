@@ -4116,3 +4116,14 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T06:01:11Z,2026-12-28,4bfd9dee23727d55,26799444,Cole Koepke,WPG,closed,off the report since 2026-12-27
 2026-12-28T06:45:59Z,2026-12-28,fb0e286420d592ea,28902979,Sandis Vilmanis,FLA,closed,off the report since 2026-12-27
 2026-12-28T06:45:59Z,2026-12-28,c77360f7df8ac7c1,2271620,Dan Vladar,PHI,closed,off the report since 2026-12-27
+2026-12-28T15:46:04Z,2026-12-28,77d14fc8b7d8abbc,2269093,Ville Husso,ANA,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,87a2e3436ca4f279,3158615,Jeremy Swayman,BOS,status_changed,Expected to be out until at least Dec 30 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,2664ad8f11ad2a47,2271613,Matt Grzelcyk,BUF,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 16
+2026-12-28T15:46:04Z,2026-12-28,39df3fab03c31acb,29167194,Adam Fantilli,CBJ,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,47a3c0ccc832b9b8,2879768,Mason Appleton,DET,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 7
+2026-12-28T15:46:04Z,2026-12-28,c6b25c36a74051f2,3116690,Filip Hallander,EDM,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 17
+2026-12-28T15:46:04Z,2026-12-28,6a515644c6a0f337,26603201,Shakir Mukhamadullin,EDM,status_changed,Expected to be out until at least Dec 28 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,a10f12740ae7b58c,2845131,Cody Glass,NJD,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Expected to be out until at least Dec 30 -> Day-to-Day
+2026-12-28T15:46:04Z,2026-12-28,05f9945109df4b52,2147340,Yanni Gourde,TBL,status_changed,Expected to be out until at least Dec 28 -> Expected to be out until at least Jan 9
+2026-12-28T15:46:04Z,2026-12-28,2356b6365e12330d,26802446,Nicolas Daws,WPG,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 4
