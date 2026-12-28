@@ -4127,3 +4127,12 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-28T15:46:04Z,2026-12-28,c9770e0363df26a8,2831903,Ilya Sorokin,NYI,status_changed,Expected to be out until at least Dec 30 -> Day-to-Day
 2026-12-28T15:46:04Z,2026-12-28,05f9945109df4b52,2147340,Yanni Gourde,TBL,status_changed,Expected to be out until at least Dec 28 -> Expected to be out until at least Jan 9
 2026-12-28T15:46:04Z,2026-12-28,2356b6365e12330d,26802446,Nicolas Daws,WPG,status_changed,IR. Expected to be out until at least Dec 28 -> IR. Expected to be out until at least Jan 4
+2026-12-28T16:45:56Z,2026-12-28,587fea64619fdb0d,2858551,Ukko-Pekka Luukkonen,BUF,status_changed,Day-to-Day -> Expected to be out until at least Dec 30
+2026-12-28T16:45:56Z,2026-12-28,bf2609acd9d9f35f,3158655,Mattias Samuelsson,BUF,status_changed,IR. Expected to be out until at least Jan 4 -> IR. Expected to be out until at least Jan 2
+2026-12-28T16:45:56Z,2026-12-28,dffcfcf43e9f2b04,1960880,Jason Zucker,BUF,status_changed,IR. Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Dec 28
+2026-12-28T16:45:56Z,2026-12-28,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,reopened,was marked returned 2026-12-26
+2026-12-28T16:45:56Z,2026-12-28,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,IR. Expected to be out until at least Dec 26 -> Expected to be out until at least Dec 29
+2026-12-28T16:45:56Z,2026-12-28,db0e8cd4cbc3be05,29405012,Sam O'Reilly,TBL,opened,Upper Body - Expected to be out until at least Jan 14
+2026-12-28T16:45:56Z,2026-12-28,a0154f41cd439774,2245501,Jordan Kyrou,WSH,status_changed,Day-to-Day -> Expected to be out until at least Dec 30
+2026-12-28T16:45:56Z,2026-12-28,33e283d6f7d1beda,2880258,Matt Roy,WSH,opened,Undisclosed - Day-to-Day
+2026-12-28T16:45:56Z,2026-12-28,a43b995ad29d3440,2094777,Dylan DeMelo,WPG,status_changed,IR. Expected to be out until at least Jan 11 -> IR. Expected to be out until at least Dec 28
