@@ -438,6 +438,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2992338,Declan Chisholm,NJD,8480990,2000-01-12,D,roster,2026-11-27
 2992501,Mathieu Olivier,CBJ,8479671,1997-02-11,R,roster,2026-11-19
 2992841,Logan O'Connor,COL,8481186,1996-08-14,R,roster,2026-09-28
+2993893,Ross Colton,NSH,8479525,1996-09-11,C,roster,2026-12-28
 3103731,Johnathan Kovacevic,NJD,8480192,1997-07-12,D,roster,2026-09-24
 3107125,Elvis Merzlikins,CBJ,8478007,1994-04-13,G,roster,2026-09-24
 3110649,Nico Sturm,MIN,8481477,1995-05-03,C,roster,2026-10-12
@@ -484,6 +485,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 50001179,Bryce Pickford,MTL,8485218,2006-04-02,D,search,2026-09-29
 50001324,Maxim Shabanov,MIN,8485702,2000-10-07,R,roster,2026-10-22
 50028669,Harrison Scott,DAL,8485485,2000-09-27,C,search,2026-09-29
+50029315,Charle-Edouard D'Astous,TBL,8480426,1998-04-21,D,roster,2026-12-28
 50043134,Kai Uchacz,VGK,8485251,2003-06-24,C,roster,2026-09-29
 50054747,Gavin McKenna,TOR,8486067,2007-12-20,L,roster,2026-12-05
 50054748,Ivar Stenberg,SJS,8486103,2007-09-30,L,roster,2026-12-22
