@@ -194,6 +194,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2269434,J.T. Compher,DET,8477456,1995-04-08,L,roster,2026-10-06
 2269435,Casey DeSmith,DAL,8479193,1991-08-13,G,roster,2026-12-27
 2269437,Andreas Englund,DET,8477971,1996-01-21,D,search,2026-09-30
+2269441,Jake Guentzel,TBL,8477404,1994-10-06,C,roster,2026-12-28
 2269463,Trevor Moore,LAK,8479675,1995-03-31,L,roster,2026-11-19
 2269473,Jack Roslovic,TOR,8478458,1997-01-29,C,roster,2026-11-09
 2271605,Michael Carcone,UTA,8479619,1996-05-19,L,roster,2026-09-24
@@ -406,6 +407,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 29404920,Berkly Catton,SEA,8484800,2006-01-14,C,roster,2026-11-29
 29404928,Konsta Helenius,BUF,8484797,2006-05-11,C,roster,2026-10-29
 29404942,Zayne Parekh,CGY,8484768,2006-02-15,D,roster,2026-12-18
+29404964,Michael Brandsegg-Nygard,DET,8484794,2005-10-05,R,roster,2026-12-28
 29404971,Trevor Connelly,VGK,8484803,2006-02-28,L,roster,2026-12-02
 29405012,Sam O'Reilly,TBL,8484770,2006-03-30,R,roster,2026-12-02
 29406961,Igor Chernyshov,SJS,8484994,2005-11-30,L,roster,2026-10-22
