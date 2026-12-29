@@ -4196,3 +4196,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-29T15:16:05Z,2026-12-29,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Dec 29 -> Day-to-Day
 2026-12-29T15:16:05Z,2026-12-29,a0154f41cd439774,2245501,Jordan Kyrou,WSH,status_changed,Expected to be out until at least Dec 30 -> Day-to-Day
 2026-12-29T15:16:05Z,2026-12-29,597699a93b460550,2094579,Erik Haula,LAK,closed,off the report since 2026-12-28
+2026-12-29T15:46:04Z,2026-12-29,fb4b24442e186c8e,1707401,Ryan Ellis,CHI,reopened,was marked returned 2026-12-28
+2026-12-29T15:46:04Z,2026-12-29,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,type_changed,Undisclosed -> Ankle
+2026-12-29T15:46:04Z,2026-12-29,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Jan 2 -> Expected to be out until at least Jan 30
+2026-12-29T15:46:04Z,2026-12-29,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-28
+2026-12-29T15:46:04Z,2026-12-29,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-28
+2026-12-29T15:46:04Z,2026-12-29,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-28
