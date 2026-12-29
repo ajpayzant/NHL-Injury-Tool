@@ -4169,3 +4169,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-29T04:16:04Z,2026-12-28,ef0388d69ecd1376,2269441,Jake Guentzel,TBL,type_changed,Undisclosed -> Head
 2026-12-29T04:16:04Z,2026-12-28,ef0388d69ecd1376,2269441,Jake Guentzel,TBL,status_changed,Expected to be out until at least Dec 29 -> Expected to be out until at least Dec 31
 2026-12-29T04:16:04Z,2026-12-28,04cd69127345a71d,50029315,Charle-Edouard D'Astous,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 31
+2026-12-29T04:45:59Z,2026-12-28,246e487614094a1d,28895785,Jiri Kulich,BUF,closed,off the report since 2026-12-28
