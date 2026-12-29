@@ -4202,3 +4202,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-29T15:46:04Z,2026-12-29,f99c6e1dccf9640c,28899632,Aidan Thompson,NYR,reopened,was marked returned 2026-12-28
 2026-12-29T15:46:04Z,2026-12-29,620048a7bd273eb4,1282170,Logan Couture,SJS,reopened,was marked returned 2026-12-28
 2026-12-29T15:46:04Z,2026-12-29,706640526ce4d2d8,2267064,MacKenzie MacEachern,VAN,reopened,was marked returned 2026-12-28
+2026-12-29T17:01:15Z,2026-12-29,3c8e5dc673812270,2845705,Josh Norris,BUF,type_changed,Leg -> Lower Body
+2026-12-29T17:01:15Z,2026-12-29,8a4322c3c9db1578,26560471,Kaiden Guhle,MTL,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
+2026-12-29T17:01:15Z,2026-12-29,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
+2026-12-29T17:01:15Z,2026-12-29,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
+2026-12-29T17:01:15Z,2026-12-29,378e52a36c238af1,2245484,Samuel Girard,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
+2026-12-29T17:01:15Z,2026-12-29,ab7fcafef403387e,1899132,Rickard Rakell,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
