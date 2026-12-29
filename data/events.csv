@@ -4208,3 +4208,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-29T17:01:15Z,2026-12-29,8cae88479813f6c1,26603168,Egor Chinakhov,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
 2026-12-29T17:01:15Z,2026-12-29,378e52a36c238af1,2245484,Samuel Girard,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
 2026-12-29T17:01:15Z,2026-12-29,ab7fcafef403387e,1899132,Rickard Rakell,PIT,status_changed,IR. Expected to be out until at least Dec 29 -> IR. Expected to be out until at least Dec 31
+2026-12-29T18:01:09Z,2026-12-29,c6f64de83b05cad9,1240390,Patrick Kane,CHI,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
+2026-12-29T18:01:09Z,2026-12-29,a5838bc8efa14c96,26603173,Mavrik Bourque,NSH,status_changed,Expected to be out until at least Jan 5 -> IR. Expected to be out until at least Jan 7
+2026-12-29T18:01:09Z,2026-12-29,04cd69127345a71d,50029315,Charle-Edouard D'Astous,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 31
