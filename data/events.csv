@@ -4217,3 +4217,8 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-29T21:15:58Z,2026-12-29,4f2770caa11796b1,3158656,Mitchell Chaffee,NYI,status_changed,Expected to be out until at least Jan 2 -> Expected to be out until at least Jan 9
 2026-12-29T22:16:05Z,2026-12-29,db0e8cd4cbc3be05,29405012,Sam O'Reilly,TBL,status_changed,Expected to be out until at least Jan 14 -> IR. Expected to be out until at least Jan 14
 2026-12-29T22:16:05Z,2026-12-29,05f9945109df4b52,2147340,Yanni Gourde,TBL,status_changed,Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Jan 9
+2026-12-30T00:15:47Z,2026-12-29,e4a8ea75da0a3bbe,2198423,MacKenzie Blackwood,COL,status_changed,Expected to be out until at least Jan 16 -> IR. Expected to be out until at least Jan 16
+2026-12-30T00:15:47Z,2026-12-29,b76baed7ccd3fbfb,29404908,Ivan Demidov,MTL,status_changed,Expected to be out until at least Jan 30 -> IR. Expected to be out until at least Jan 30
+2026-12-30T00:15:47Z,2026-12-29,6d0e918750f30f3f,2993893,Ross Colton,NSH,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
+2026-12-30T00:15:47Z,2026-12-29,1e88ea2e79bd0b35,50001161,Michael Misa,SJS,status_changed,Day-to-Day -> Expected to be out until at least Jan 1
+2026-12-30T00:15:47Z,2026-12-29,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Day-to-Day -> Expected to be out until at least Dec 31
