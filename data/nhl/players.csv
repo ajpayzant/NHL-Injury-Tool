@@ -158,6 +158,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 2198286,Mathew Barzal,NYI,8478445,1997-05-26,C,roster,2026-09-24
 2198287,Anthony Beauvillier,WSH,8478463,1997-06-08,R,roster,2026-11-24
 2198288,Thomas Chabot,OTT,8478469,1997-01-30,D,roster,2026-10-18
+2198314,Ben Hutton,NYI,8477018,1993-04-20,D,roster,2026-12-30
 2198317,Jared McCann,SEA,8477955,1996-05-31,L,roster,2026-10-24
 2198423,MacKenzie Blackwood,COL,8478406,1996-12-09,G,roster,2026-12-03
 2198485,Jonas Siegenthaler,NJD,8478399,1997-05-06,D,roster,2026-10-07
@@ -477,6 +478,7 @@ key,player,team,nhl_id,birth_date,nhl_position,matched_by,checked
 433603,Corey Perry,LAK,8470621,1985-05-16,R,roster,2026-09-24
 50001091,Carter Bear,DET,8485362,2006-11-04,L,search,2026-09-28
 50001108,Gabriel D'Aigle,PIT,8485569,2006-11-21,G,search,2026-09-27
+50001112,Victor Eklund,NYI,8485388,2006-10-03,R,roster,2026-12-30
 50001120,Anton Frondell,CHI,8485391,2007-05-07,C,roster,2026-11-21
 50001127,James Hagens,BOS,8485395,2006-11-03,C,roster,2026-11-06
 50001142,Benjamin Kindel,PIT,8485414,2007-04-19,C,roster (nickname),2026-09-24
