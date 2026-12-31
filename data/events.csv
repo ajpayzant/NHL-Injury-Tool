@@ -4289,3 +4289,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-31T18:01:08Z,2026-12-31,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 5
 2026-12-31T18:01:08Z,2026-12-31,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Jan 5
 2026-12-31T18:01:08Z,2026-12-31,94de5e11cd05bbbd,29519422,Arttu Hyry,DAL,opened,Lower Body - Day-to-Day
+2026-12-31T19:01:06Z,2026-12-31,2a8fb608c73cf68c,26635172,Devin Cooley,CGY,opened,Undisclosed - Expected to be out until at least Jan 2
+2026-12-31T19:01:06Z,2026-12-31,a5838bc8efa14c96,26603173,Mavrik Bourque,NSH,status_changed,IR. Expected to be out until at least Jan 7 -> IR. Expected to be out until at least Jan 14
+2026-12-31T19:01:06Z,2026-12-31,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
