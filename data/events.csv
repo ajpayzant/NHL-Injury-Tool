@@ -4264,3 +4264,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-30T22:45:56Z,2026-12-30,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Expected to be out until at least Dec 31 -> Day-to-Day
 2026-12-30T23:45:14Z,2026-12-30,9de5c2b6f6f41d1f,2198314,Ben Hutton,NYI,opened,Upper Body - Day-to-Day
 2026-12-30T23:45:14Z,2026-12-30,72104c4b580f101d,50001112,Victor Eklund,NYI,opened,Upper Body - Day-to-Day
+2026-12-31T00:46:08Z,2026-12-30,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,type_changed,Upper Body -> Shoulder
+2026-12-31T00:46:08Z,2026-12-30,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Day-to-Day -> Expected to be out until at least Jan 13
