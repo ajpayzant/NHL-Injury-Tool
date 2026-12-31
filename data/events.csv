@@ -4286,3 +4286,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-31T13:45:51Z,2026-12-31,eddbc43d849b09c9,2845693,Gabriel Vilardi,WPG,status_changed,IR. Expected to be out until at least Dec 31 -> IR. Expected to be out until at least Jan 4
 2026-12-31T17:01:00Z,2026-12-31,0db99ffe55d448b9,2076037,Ryan Pulock,NYI,status_changed,Expected to be out until at least Jan 13 -> IR. Expected to be out until at least Jan 13
 2026-12-31T17:01:00Z,2026-12-31,9de5c2b6f6f41d1f,2198314,Ben Hutton,NYI,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 7
+2026-12-31T18:01:08Z,2026-12-31,1aa51688fd46e944,2000665,Hampus Lindholm,BOS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 5
+2026-12-31T18:01:08Z,2026-12-31,cc577620d42c7ec6,2921613,Will Borgen,BOS,status_changed,IR. Expected to be out until at least Jan 2 -> IR. Expected to be out until at least Jan 5
+2026-12-31T18:01:08Z,2026-12-31,94de5e11cd05bbbd,29519422,Arttu Hyry,DAL,opened,Lower Body - Day-to-Day
