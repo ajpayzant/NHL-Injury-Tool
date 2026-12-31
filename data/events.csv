@@ -4293,3 +4293,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-31T19:01:06Z,2026-12-31,a5838bc8efa14c96,26603173,Mavrik Bourque,NSH,status_changed,IR. Expected to be out until at least Jan 7 -> IR. Expected to be out until at least Jan 14
 2026-12-31T19:01:06Z,2026-12-31,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
 2026-12-31T20:01:07Z,2026-12-31,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
+2026-12-31T21:01:00Z,2026-12-31,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
