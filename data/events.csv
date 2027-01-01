@@ -4295,3 +4295,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2026-12-31T20:01:07Z,2026-12-31,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
 2026-12-31T21:01:00Z,2026-12-31,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
 2026-12-31T21:56:19Z,2026-12-31,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,IR. Expected to be out until at least Jan 9 -> IR. Expected to be out until at least Jan 1
+2027-01-01T02:01:15Z,2026-12-31,94de5e11cd05bbbd,29519422,Arttu Hyry,DAL,status_changed,Day-to-Day -> Expected to be out until at least Jan 2
+2027-01-01T02:01:15Z,2026-12-31,0b1428547def425b,2000655,Radek Faksa,DAL,type_changed,Lower Body -> Knee
+2027-01-01T02:01:15Z,2026-12-31,0b1428547def425b,2000655,Radek Faksa,DAL,status_changed,IR. Expected to be out until at least Feb 8 -> IR. Expected to be out until at least Feb 16
