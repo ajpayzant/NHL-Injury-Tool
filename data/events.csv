@@ -4310,3 +4310,9 @@ at,date,injury_id,player_id,player,team,event,detail
 2027-01-01T08:15:56Z,2027-01-01,66275bf29a5bafd6,2940989,Joseph Veleno,NYR,closed,off the report since 2026-12-31
 2027-01-01T16:15:59Z,2027-01-01,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 9
 2027-01-01T16:15:59Z,2027-01-01,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 2
+2027-01-01T19:15:56Z,2027-01-01,2a8fb608c73cf68c,26635172,Devin Cooley,CGY,status_changed,Expected to be out until at least Jan 2 -> Day-to-Day
+2027-01-01T19:15:56Z,2027-01-01,94de5e11cd05bbbd,29519422,Arttu Hyry,DAL,status_changed,Expected to be out until at least Jan 2 -> Day-to-Day
+2027-01-01T19:15:56Z,2027-01-01,184c146784942d65,1707441,Ryan O'Reilly,NSH,opened,Undisclosed - Expected to be out until at least Jan 2
+2027-01-01T19:15:56Z,2027-01-01,d45e16bdf5309d6e,2879806,Brandon Hagel,TBL,status_changed,Expected to be out until at least Jan 2 -> Expected to be out until at least Jan 5
+2027-01-01T19:15:56Z,2027-01-01,424b063bd44204f2,2923811,Victor Olofsson,VGK,status_changed,Expected to be out until at least Jan 2 -> Day-to-Day
+2027-01-01T19:15:56Z,2027-01-01,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Expected to be out until at least Jan 2 -> Day-to-Day
