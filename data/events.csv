@@ -4308,3 +4308,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2027-01-01T07:15:53Z,2027-01-01,5fbd3fe7a4447a84,1757712,Tyler Seguin,DAL,closed,off the report since 2026-12-31
 2027-01-01T08:15:56Z,2027-01-01,ba675cbbfb6606f7,1707422,Darcy Kuemper,LAK,closed,off the report since 2026-12-31
 2027-01-01T08:15:56Z,2027-01-01,66275bf29a5bafd6,2940989,Joseph Veleno,NYR,closed,off the report since 2026-12-31
+2027-01-01T16:15:59Z,2027-01-01,c15f904538969e54,3111074,Blake Lizotte,PIT,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 9
+2027-01-01T16:15:59Z,2027-01-01,ca26797a2a1b29f3,26603193,Yaroslav Askarov,SJS,status_changed,IR. Expected to be out until at least Jan 1 -> IR. Expected to be out until at least Jan 2
