@@ -4300,3 +4300,4 @@ at,date,injury_id,player_id,player,team,event,detail
 2027-01-01T02:01:15Z,2026-12-31,0b1428547def425b,2000655,Radek Faksa,DAL,status_changed,IR. Expected to be out until at least Feb 8 -> IR. Expected to be out until at least Feb 16
 2027-01-01T03:00:59Z,2026-12-31,f49812e36874ae67,29223012,Adam Klapka,CGY,opened,Upper Body - Day-to-Day
 2027-01-01T03:00:59Z,2026-12-31,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,status_changed,IR. Expected to be out until at least Feb 8 -> IR. Expected to be out until at least Feb 23
+2027-01-01T05:01:03Z,2027-01-01,378e52a36c238af1,2245484,Samuel Girard,PIT,closed,off the report since 2026-12-31
