@@ -4318,3 +4318,6 @@ at,date,injury_id,player_id,player,team,event,detail
 2027-01-01T19:15:56Z,2027-01-01,21213b8ca927e040,2198285,Rasmus Andersson,VGK,status_changed,Expected to be out until at least Jan 2 -> Day-to-Day
 2027-01-01T20:15:52Z,2027-01-01,184c146784942d65,1707441,Ryan O'Reilly,NSH,type_changed,Undisclosed -> Personal
 2027-01-01T20:15:52Z,2027-01-01,a5e162db814ec34a,2147476,Nick Paul,TOR,status_changed,Day-to-Day -> IR. Expected to be out until at least Jan 7
+2027-01-01T21:15:43Z,2027-01-01,4ede9c60a3feb3a6,2094794,Scott Mayfield,NYI,opened,Undisclosed - Day-to-Day
+2027-01-01T21:15:43Z,2027-01-01,a1fe42c209534600,1128973,Evgeni Malkin,PIT,opened,Not Injury Related - Expected to be out until at least Jan 3
+2027-01-01T21:15:43Z,2027-01-01,a5e162db814ec34a,2147476,Nick Paul,TOR,status_changed,IR. Expected to be out until at least Jan 7 -> IR. Expected to be out until at least Jan 14
