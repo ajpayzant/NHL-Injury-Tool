@@ -4301,3 +4301,5 @@ at,date,injury_id,player_id,player,team,event,detail
 2027-01-01T03:00:59Z,2026-12-31,f49812e36874ae67,29223012,Adam Klapka,CGY,opened,Upper Body - Day-to-Day
 2027-01-01T03:00:59Z,2026-12-31,e3b0edecbd624720,2178852,Mikko Rantanen,DAL,status_changed,IR. Expected to be out until at least Feb 8 -> IR. Expected to be out until at least Feb 23
 2027-01-01T05:01:03Z,2027-01-01,378e52a36c238af1,2245484,Samuel Girard,PIT,closed,off the report since 2026-12-31
+2027-01-01T06:01:11Z,2027-01-01,643c01a9124a88af,2845354,Jake Oettinger,DAL,opened,Illness - Day-to-Day
+2027-01-01T06:01:11Z,2027-01-01,cbbc9158761d543a,2269435,Casey DeSmith,DAL,closed,off the report since 2026-12-31
